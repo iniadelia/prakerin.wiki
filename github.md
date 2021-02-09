@@ -11,9 +11,10 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 3. Lalu kalian klik verify
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_3.png)
+
 4. Jika sudah kaliam pilih icon spiral galaxy
 
-4. Jika sudah benar kalian bisa pilih create account
+![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_4.png)
 
 5. Kemudian kalian di minta untuk mengisi pekerjaan kalian, jika kalian seorang siswa maka kalian bisa pilih student
 
@@ -41,10 +42,10 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 15. Setelah itu kalian bisa pilih icon wiki lalu klik create this first page apabila kalian ingin mempublish sesuatu
 
 16. Kalian bisa tulis judul nya sesuai keinginan kalian
+
 17. Jika sudah kalian bisa isi sesuai yang kalian mau untuk di publish, jika sudah kalian bisa klik save page
+
+
 18. Tampilan di bawah ini merupakan tampilan jika kalian sudah berhasil mem publish
 19. Apabila kalian ingin memberi link github, kalian bisa klik kode dan klik gambar icon copy seperti di bawah ini
 
-
-3. Lalu kalian klik verify
-![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_3.png)
