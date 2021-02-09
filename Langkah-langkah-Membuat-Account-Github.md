@@ -15,7 +15,7 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 7. Setelah itu kalian di minta juga untuk memilih beberapa banyak pengalaman pemrograman yang kalian miliki, jika belum pernah kalian bisa pilih none
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_7.png)
 8. Lalu kalian akan di beri pertanyaan yaitu apa tujuan kalian menggunakan github ini, dan kalian bisa memilih sesuai tujuan kalian dan karena disini saya tujuan saya untuk mrmpelajari git, github maka saya memilih learn git and github dan juga School work and student projects
-
+![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_8.png)
 9. Dan jika kalian tertarik pada sesuatu maka masuklah ke kolom ini lalu klik complete setup
 
 10. Jika sudah kalian bisa cek email kalian dan apabila terdapat pesan baru berupa perintah untuk verifikasi email, maka kalian bisa buka pesan tersebut
