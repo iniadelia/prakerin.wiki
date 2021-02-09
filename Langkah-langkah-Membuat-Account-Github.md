@@ -34,31 +34,31 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 
 8. Dan jika kalian tertarik pada sesuatu maka masuklah ke kolom ini lalu klik **complete setup**
 
-
+![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_8.png)
 
 9. Jika sudah kalian bisa cek email kalian dan apabila terdapat pesan baru berupa perintah untuk verifikasi email, maka kalian bisa buka pesan tersebut
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_9.png)
 
-10. Setelah kalian buka email tersebut kemudian kalian klik verify email address pada pesan tersebut
+10. Setelah kalian buka email tersebut kemudian kalian klik **verify email address** pada pesan tersebut
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_10.png)
 
-11. Lalu Sign in dengan memasukkan username dan password kembali
+11. Lalu **Sign in** dengan memasukkan username dan password kembali
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_11.png)
 
-12. Kemudian kalian akan di tanyakan sebuah pertanyaan berupa "apa yang anda lakukan terlebih dahulu?" dan disini saya memilih option create a repository karena disini saya akan membuat repository terlebih dahulu
+12. Kemudian kalian akan di tanyakan sebuah pertanyaan berupa "apa yang anda lakukan terlebih dahulu?" dan disini saya memilih option **create a repository** karena disini saya akan membuat repositorya terlebih dahulu
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_12.png)
 
 13. Setelah itu kalian bisa membuat repository sesuai yang kalian inginkan, dengan cara:
-•	mengisi repository name
+* mengisi **repository name**
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_13.png)
 
-•	memilih untuk membuat repository public atau private, 
-•	lalu kalian centang option add a readme file lalu klik create repositor
+* memilih untuk membuat **repository public atau private**
+* lalu kalian centang **option add a readme file** lalu klik **create repositor**
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_14.png)
 
@@ -66,7 +66,7 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_15.png)
 
-15. Setelah itu kalian bisa pilih icon wiki lalu klik create this first page apabila kalian ingin mempublish sesuatu
+15. Setelah itu kalian bisa pilih icon **wiki** lalu klik **create this first page** apabila kalian ingin mempublish sesuatu
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_16.png)
 
@@ -74,19 +74,19 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_17.png)
 
-17. Dan untuk menambahkan gambar kalian bisa  upload terlebih dahulu pilih add file lalu pilih juga Upload files
+17. Dan untuk menambahkan gambar kalian bisa upload terlebih dahulu pilih **add file** lalu pilih juga **Upload files**
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_21.png)
 
-18. Kemudian kalian pilih Or choose your files
+18. Kemudian kalian pilih **Or choose your files**
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_22.png)
 
-19. Setelah itu kalian bisa pilih Commit changes
+19. Setelah itu kalian bisa pilih **Commit changes**
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_23.png)
 
-20. Jika sudah kalian bisa isi sesuai yang kalian mau untuk di publish, jika sudah kalian bisa klik save page
+20. Jika sudah kalian bisa isi sesuai yang kalian mau untuk di publish, jika sudah kalian bisa klik **save page**
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_18.png)
 
@@ -94,7 +94,7 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_19.png)
 
-22. Apabila kalian ingin memberi link github, kalian bisa klik kode dan klik gambar icon copy seperti di bawah ini
+22. Apabila kalian ingin memberi link github, kalian bisa klik **kode** dan klik gambar icon copy seperti di bawah ini
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_20.png)
 
