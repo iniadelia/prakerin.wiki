@@ -4,14 +4,12 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_1.png)
 2. Kemudian kalian bisa isi username, email dan password untuk account Github kalian
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_2.png)
-3. Lalu kalian klik verify
-
+3. Lalu kalian bisa klik verify
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_3.png)
 4. Jika sudah kaliam pilih icon spiral galaxy
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_4.png)
-
 5. Jika sudah benar kalian bisa pilih create account
-![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_5.png)
+
 6. Kemudian kalian di minta untuk mengisi pekerjaan kalian, jika kalian seorang siswa maka kalian bisa pilih student
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_6.png)
 7. Setelah itu kalian di minta juga untuk memilih beberapa banyak pengalaman pemrograman yang kalian miliki, jika belum pernah kalian bisa pilih none
