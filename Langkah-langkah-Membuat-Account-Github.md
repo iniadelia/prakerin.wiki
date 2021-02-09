@@ -69,6 +69,8 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 
 16. Kalian bisa tulis judul nya sesuai keinginan kalian
 
+![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_17.png)
+
 17. Jika sudah kalian bisa isi sesuai yang kalian mau untuk di publish, jika sudah kalian bisa klik save page
 
 
