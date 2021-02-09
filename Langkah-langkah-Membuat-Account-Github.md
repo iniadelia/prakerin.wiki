@@ -53,6 +53,7 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 
 13. Setelah itu kalian bisa membuat repository sesuai yang kalian inginkan, dengan cara:
 •	mengisi repository name
+![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_13.png)
 •	memilih untuk membuat repository public atau private, 
 •	lalu kalian centang option add a readme file lalu klik create repositor
 
