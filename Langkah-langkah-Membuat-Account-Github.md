@@ -5,7 +5,7 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 2. Kemudian kalian bisa isi username, email dan password untuk account Github kalian
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_2.png)
 3. Lalu kalian klik verify
-
+![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_3.png)
 4. Jika sudah kaliam pilih icon spiral galaxy
 
 4. Jika sudah benar kalian bisa pilih create account
