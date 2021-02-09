@@ -61,6 +61,8 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 
 14. Dan akan memunculkan tampilan github yakni seperti ini
 
+![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_15.png)
+
 15. Setelah itu kalian bisa pilih icon wiki lalu klik create this first page apabila kalian ingin mempublish sesuatu
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_16.png)
