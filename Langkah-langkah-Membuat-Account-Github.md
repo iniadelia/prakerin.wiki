@@ -76,7 +76,11 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_21.png)
 
 18. Kemudian kalian pilih Or choose your files
+
+![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_22.png)
+
 19. Setelah itu kalian bisa pilih Commit changes
+
 20. Jika sudah kalian bisa isi sesuai yang kalian mau untuk di publish, jika sudah kalian bisa klik save page
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_18.png)
