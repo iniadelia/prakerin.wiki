@@ -8,36 +8,36 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_3.png)
 4. Jika sudah kaliam pilih icon spiral galaxy
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_4.png)
-4. Jika sudah benar kalian bisa pilih create account
+5. Jika sudah benar kalian bisa pilih create account
+![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_5.png)
+6. Kemudian kalian di minta untuk mengisi pekerjaan kalian, jika kalian seorang siswa maka kalian bisa pilih student
 
-5. Kemudian kalian di minta untuk mengisi pekerjaan kalian, jika kalian seorang siswa maka kalian bisa pilih student
+7. Setelah itu kalian di minta juga untuk memilih beberapa banyak pengalaman pemrograman yang kalian miliki, jika belum pernah kalian bisa pilih none
 
-6. Setelah itu kalian di minta juga untuk memilih beberapa banyak pengalaman pemrograman yang kalian miliki, jika belum pernah kalian bisa pilih none
+8. Lalu kalian akan di beri pertanyaan yaitu apa tujuan kalian menggunakan github ini, dan kalian bisa memilih sesuai tujuan kalian dan karena disini saya tujuan saya untuk mrmpelajari git, github maka saya memilih learn git and github dan juga School work and student projects
 
-7. Lalu kalian akan di beri pertanyaan yaitu apa tujuan kalian menggunakan github ini, dan kalian bisa memilih sesuai tujuan kalian dan karena disini saya tujuan saya untuk mrmpelajari git, github maka saya memilih learn git and github dan juga School work and student projects
+9. Dan jika kalian tertarik pada sesuatu maka masuklah ke kolom ini lalu klik complete setup
 
-8. Dan jika kalian tertarik pada sesuatu maka masuklah ke kolom ini lalu klik complete setup
+10. Jika sudah kalian bisa cek email kalian dan apabila terdapat pesan baru berupa perintah untuk verifikasi email, maka kalian bisa buka pesan tersebut
 
-9. Jika sudah kalian bisa cek email kalian dan apabila terdapat pesan baru berupa perintah untuk verifikasi email, maka kalian bisa buka pesan tersebut
+11. Setelah kalian buka email tersebut kemudian kalian klik verify email address pada pesan tersebut
 
-10. Setelah kalian buka email tersebut kemudian kalian klik verify email address pada pesan tersebut
+12. Lalu Sign in dengan memasukkan username dan password kembali
 
-11. Lalu Sign in dengan memasukkan username dan password kembali
+13. Kemudian kalian akan di tanyakan sebuah pertanyaan berupa "apa yang anda lakukan terlebih dahulu?" dan disini saya memilih option create a repository karena disini saya akan membuat repository terlebih dahulu
 
-12. Kemudian kalian akan di tanyakan sebuah pertanyaan berupa "apa yang anda lakukan terlebih dahulu?" dan disini saya memilih option create a repository karena disini saya akan membuat repository terlebih dahulu
-
-13. Setelah itu kalian bisa membuat repository sesuai yang kalian inginkan, dengan cara:
+14. Setelah itu kalian bisa membuat repository sesuai yang kalian inginkan, dengan cara:
 •	mengisi repository name
 •	memilih untuk membuat repository public atau private, 
 •	lalu kalian centang option add a readme file lalu klik create repositor
 
-14. Dan akan memunculkan tampilan github yakni seperti ini
+15. Dan akan memunculkan tampilan github yakni seperti ini
 
-15. Setelah itu kalian bisa pilih icon wiki lalu klik create this first page apabila kalian ingin mempublish sesuatu
+16. Setelah itu kalian bisa pilih icon wiki lalu klik create this first page apabila kalian ingin mempublish sesuatu
 
-16. Kalian bisa tulis judul nya sesuai keinginan kalian
-17. Jika sudah kalian bisa isi sesuai yang kalian mau untuk di publish, jika sudah kalian bisa klik save page
-18. Tampilan di bawah ini merupakan tampilan jika kalian sudah berhasil mem publish
+17. Kalian bisa tulis judul nya sesuai keinginan kalian
+18. Jika sudah kalian bisa isi sesuai yang kalian mau untuk di publish, jika sudah kalian bisa klik save page
+19. Tampilan di bawah ini merupakan tampilan jika kalian sudah berhasil mem publish
 19. Apabila kalian ingin memberi link github, kalian bisa klik kode dan klik gambar icon copy seperti di bawah ini
 
 
