@@ -63,6 +63,8 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 
 15. Setelah itu kalian bisa pilih icon wiki lalu klik create this first page apabila kalian ingin mempublish sesuatu
 
+![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_16.png)
+
 16. Kalian bisa tulis judul nya sesuai keinginan kalian
 
 17. Jika sudah kalian bisa isi sesuai yang kalian mau untuk di publish, jika sudah kalian bisa klik save page
