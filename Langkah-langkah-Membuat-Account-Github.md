@@ -49,6 +49,8 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 
 12. Kemudian kalian akan di tanyakan sebuah pertanyaan berupa "apa yang anda lakukan terlebih dahulu?" dan disini saya memilih option create a repository karena disini saya akan membuat repository terlebih dahulu
 
+![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_12.png)
+
 13. Setelah itu kalian bisa membuat repository sesuai yang kalian inginkan, dengan cara:
 •	mengisi repository name
 •	memilih untuk membuat repository public atau private, 
