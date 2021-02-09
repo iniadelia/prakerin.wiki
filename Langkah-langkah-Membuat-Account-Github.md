@@ -37,6 +37,8 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 
 9. Jika sudah kalian bisa cek email kalian dan apabila terdapat pesan baru berupa perintah untuk verifikasi email, maka kalian bisa buka pesan tersebut
 
+![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_9.png)
+
 10. Setelah kalian buka email tersebut kemudian kalian klik verify email address pada pesan tersebut
 
 11. Lalu Sign in dengan memasukkan username dan password kembali
