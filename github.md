@@ -29,6 +29,7 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 
 7. Lalu kalian akan di beri pertanyaan yaitu apa tujuan kalian menggunakan github ini, dan kalian bisa memilih sesuai tujuan kalian dan karena disini saya tujuan saya untuk mrmpelajari git, github maka saya memilih learn git and github dan juga School work and student projects
 
+![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_7.png)
 
 8. Dan jika kalian tertarik pada sesuatu maka masuklah ke kolom ini lalu klik complete setup
 
