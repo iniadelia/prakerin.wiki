@@ -1,6 +1,6 @@
 Github adalah sebuah layanan host website yang di rancang khusus untuk developer atau programer untuk proyek pengembangan perangkat lunak yang menggunakan sistem kendali versi git dan layanan hosting internet. Hal ini banyak di gunakan untuk kode komputer. Berikut ini langkah-langkah pembuatannya:
 
-1. Pertama kalian bisa masuk pada link berikut ini https://github.com/ setelah itu klik Sign up seperti gambar di bawah
+1.  Pertama kalian bisa masuk pada link berikut ini https://github.com/ setelah itu klik Sign up seperti gambar di bawah
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_1.png)
 
@@ -71,13 +71,18 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_17.png)
 
-17. Jika sudah kalian bisa isi sesuai yang kalian mau untuk di publish, jika sudah kalian bisa klik save page
+17. Dan untuk menambahkan gambar kalian bisa  upload terlebih dahulu pilih add file lalu pilih juga Upload files
+18. Kemudian kalian pilih Or choose your files
+19. Setelah itu kalian bisa pilih Commit changes
+20. Jika sudah kalian bisa isi sesuai yang kalian mau untuk di publish, jika sudah kalian bisa klik save page
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_18.png)
 
-18. Tampilan di bawah ini merupakan tampilan jika kalian sudah berhasil mem publish
+21. Tampilan di bawah ini merupakan tampilan jika kalian sudah berhasil mem publish
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_19.png)
 
-19. Apabila kalian ingin memberi link github, kalian bisa klik kode dan klik gambar icon copy seperti di bawah ini
+22. Apabila kalian ingin memberi link github, kalian bisa klik kode dan klik gambar icon copy seperti di bawah ini
+
+![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_20.png)
 
