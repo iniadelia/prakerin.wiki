@@ -72,6 +72,9 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_17.png)
 
 17. Dan untuk menambahkan gambar kalian bisa  upload terlebih dahulu pilih add file lalu pilih juga Upload files
+
+![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_21.png)
+
 18. Kemudian kalian pilih Or choose your files
 19. Setelah itu kalian bisa pilih Commit changes
 20. Jika sudah kalian bisa isi sesuai yang kalian mau untuk di publish, jika sudah kalian bisa klik save page
