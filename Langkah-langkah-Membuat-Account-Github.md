@@ -23,6 +23,8 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 
 11. Setelah kalian buka email tersebut kemudian kalian klik verify email address pada pesan tersebut
 
+![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_11.png)
+
 12. Lalu Sign in dengan memasukkan username dan password kembali
 
 13. Kemudian kalian akan di tanyakan sebuah pertanyaan berupa "apa yang anda lakukan terlebih dahulu?" dan disini saya memilih option create a repository karena disini saya akan membuat repository terlebih dahulu
