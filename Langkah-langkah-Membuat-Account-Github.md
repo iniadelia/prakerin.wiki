@@ -8,7 +8,6 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_3.png)
 4. Jika sudah kaliam pilih icon spiral galaxy
-
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_4.png)
 5. Jika sudah benar kalian bisa pilih create account
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_5%20(1).png)
