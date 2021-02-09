@@ -76,5 +76,8 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_18.png)
 
 18. Tampilan di bawah ini merupakan tampilan jika kalian sudah berhasil mem publish
+
+![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_19.png)
+
 19. Apabila kalian ingin memberi link github, kalian bisa klik kode dan klik gambar icon copy seperti di bawah ini
 
