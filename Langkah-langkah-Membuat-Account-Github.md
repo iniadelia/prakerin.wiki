@@ -57,6 +57,8 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 •	memilih untuk membuat repository public atau private, 
 •	lalu kalian centang option add a readme file lalu klik create repositor
 
+![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_14.png)
+
 14. Dan akan memunculkan tampilan github yakni seperti ini
 
 15. Setelah itu kalian bisa pilih icon wiki lalu klik create this first page apabila kalian ingin mempublish sesuatu
