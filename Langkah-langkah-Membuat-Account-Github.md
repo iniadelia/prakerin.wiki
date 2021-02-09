@@ -1,39 +1,40 @@
 Github adalah sebuah layanan host website yang di rancang khusus untuk developer atau programer untuk proyek pengembangan perangkat lunak yang menggunakan sistem kendali versi git dan layanan hosting internet. Hal ini banyak di gunakan untuk kode komputer. Berikut ini langkah-langkah pembuatannya:
 
-1.  Pertama kalian bisa masuk pada link berikut ini https://github.com/ setelah itu klik Sign up seperti gambar di bawah
+1.  Pertama kalian bisa masuk pada link berikut ini [https://github.com/](https://github.com/) setelah itu klik **Sign up** seperti gambar di bawah
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_1.png)
 
-2. Kemudian kalian bisa isi username, email dan password untuk account Github kalian
+2. Kemudian kalian bisa isi **username**, **email** dan **password** untuk account Github kalian
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_2.png)
 
-3. Lalu kalian klik verify
+3. Lalu kalian klik **verify**
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_3.png)
 
-4. Jika sudah kaliam pilih icon spiral galaxy
+4. Jika sudah kalian pilih icon spiral galaxy
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_4.png)
 
-5. Jika sudah benar kalian bisa pilih create account
+5. Jika sudah benar kalian bisa pilih **create account**
+
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_5%20(1).png)
 
-6. Kemudian kalian di minta untuk mengisi pekerjaan kalian, jika kalian seorang siswa maka kalian bisa pilih student
+6. Kemudian kalian di minta untuk mengisi pekerjaan kalian, jika kalian seorang siswa maka kalian bisa pilih **student**
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_5.png)
 
-6. Setelah itu kalian di minta juga untuk memilih beberapa banyak pengalaman pemrograman yang kalian miliki, jika belum pernah kalian bisa pilih none
+6. Setelah itu kalian di minta juga untuk memilih beberapa banyak pengalaman pemrograman yang kalian miliki, jika belum pernah kalian bisa pilih **none**
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_6.png)
 
-7. Lalu kalian akan di beri pertanyaan yaitu apa tujuan kalian menggunakan github ini, dan kalian bisa memilih sesuai tujuan kalian dan karena disini saya tujuan saya untuk mrmpelajari git, github maka saya memilih learn git and github dan juga School work and student projects
+7. Lalu kalian akan di beri pertanyaan yaitu apa tujuan kalian menggunakan github ini, dan kalian bisa memilih sesuai tujuan kalian, dan karena disini tujuan saya untuk mrmpelajari git, github maka saya memilih l**earn git and github** dan juga **School work and student projects**
 
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_7.png)
 
-8. Dan jika kalian tertarik pada sesuatu maka masuklah ke kolom ini lalu klik complete setup
+8. Dan jika kalian tertarik pada sesuatu maka masuklah ke kolom ini lalu klik **complete setup**
 
-![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_7.png)
+
 
 9. Jika sudah kalian bisa cek email kalian dan apabila terdapat pesan baru berupa perintah untuk verifikasi email, maka kalian bisa buka pesan tersebut
 
@@ -53,7 +54,9 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 
 13. Setelah itu kalian bisa membuat repository sesuai yang kalian inginkan, dengan cara:
 •	mengisi repository name
+
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_13.png)
+
 •	memilih untuk membuat repository public atau private, 
 •	lalu kalian centang option add a readme file lalu klik create repositor
 
@@ -80,6 +83,8 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_22.png)
 
 19. Setelah itu kalian bisa pilih Commit changes
+
+![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_23.png)
 
 20. Jika sudah kalian bisa isi sesuai yang kalian mau untuk di publish, jika sudah kalian bisa klik save page
 
