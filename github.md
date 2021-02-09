@@ -17,6 +17,7 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 ![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_4.png)
 
 5. Jika sudah benar kalian bisa pilih create account
+![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_5%20(1).png)
 
 6. Kemudian kalian di minta untuk mengisi pekerjaan kalian, jika kalian seorang siswa maka kalian bisa pilih student
 
