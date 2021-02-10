@@ -94,6 +94,8 @@ Berikut beserta jawaban di buku:
 
 ![](https://github.com/iniadelia/prakerin/blob/main/1.jpg)
 
+![](https://github.com/iniadelia/prakerin/blob/main/2.jpg)
+
 
 
 
