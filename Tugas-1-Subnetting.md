@@ -91,3 +91,10 @@
 
 
 Berikut beserta jawaban di buku:
+
+![](https://github.com/iniadelia/prakerin/blob/main/1.jpg)
+
+
+
+
+
