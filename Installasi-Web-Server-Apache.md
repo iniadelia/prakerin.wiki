@@ -28,6 +28,8 @@ Alat dan bahan:
    ![](https://github.com/iniadelia/prakerin/blob/main/5.png)
 
 6. Lalu ketikkan perintah **ifconfig** untuk melihat IP Address pada debian yang saat ini kalian gunakan untuk menginstall Apache.
+ 
+   ![](https://github.com/iniadelia/prakerin/blob/main/6.png)
 
 7. Kemudian masukkan Perintah **cd /var/www/** untuk berpindah ke direktori tersebut, kemudian ketik **ls -lah** untuk menampilkan isi direktori tersebut.
 
