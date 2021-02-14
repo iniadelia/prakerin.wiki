@@ -61,6 +61,8 @@ Alat dan bahan:
 
 14. Lalu copy file **000-default.conf** dengan menggunakan nama yang berbeda. disini saya akan meng-copy dengan menggunakan nama **prakerin.conf**. untuk meng-copy nya kalian bisa menggunakan perintah **cp 000-default.conf prakerin.conf**. lalu buka file yang telah di copy tadi dengan menggunakan perintah **nano prakerin.conf**.
 
+   ![](https://github.com/iniadelia/prakerin/blob/main/14.png)
+
 15. Selanjutnya kalian bisa menambahkan nama direktori yang telah di buat tadi pada bagian **document root**. karena tadi saya membuat dengan nama prakerin maka saya tambahkan **/prakerin** setelah **/html**. Jika sudah kalian bisa simpan dengan tekan **ctrl+x -y -Enter**.
 
 16. Kemudian masukkan perintah **a2ensite parkerin.conf** untuk mengaktifkan vhost yang telah di buat pada apache.
