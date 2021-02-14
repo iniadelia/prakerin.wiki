@@ -53,6 +53,8 @@ Alat dan bahan:
 
 12. Kemudian kalian bisa masukkan atau ketikkan apa saja yang kalian mau. misalnya saya menulis **prakerin Web Server**, Jika sudah kalian bisa simpan dengan tekan **ctrl+x -y -Enter**.
 
+   ![](https://github.com/iniadelia/prakerin/blob/main/12.png)
+
 13. Selanjutnya kalian pindah direktori dengan perintah **cd /etc/apache2**, lalu **cd sites-available**. jika sudah kalian bisa masukkan perintah **ls -lah** untuk menampilkan file yang terdapat dalam direktori tersebut.
 
 14. Lalu copy file **000-default.conf** dengan menggunakan nama yang berbeda. disini saya akan meng-copy dengan menggunakan nama **prakerin.conf**. untuk meng-copy nya kalian bisa menggunakan perintah **cp 000-default.conf prakerin.conf**. lalu buka file yang telah di copy tadi dengan menggunakan perintah **nano prakerin.conf**.
