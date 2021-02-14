@@ -45,6 +45,8 @@ Alat dan bahan:
 
 10. Selanjutnya kalian masuk ke direktori yang tadi telah kita buat dengan menggunakan perintah **cd prakerin** dan kalian buat file baru. disini saya membuat file baru dengan nama test dengan menggunakan perintah **touch test.txt**.
 
+   ![](https://github.com/iniadelia/prakerin/blob/main/10.png)
+
 11. Lalu masuk ke file yang baru saja kalian buat dengan menggunakan perintah **nano test.txt**.
 
 12. Kemudian kalian bisa masukkan atau ketikkan apa saja yang kalian mau. misalnya saya menulis **prakerin Web Server**, Jika sudah kalian bisa simpan dengan tekan **ctrl+x -y -Enter**.
