@@ -89,4 +89,7 @@ Alat dan bahan:
 
 21. Kemudian setelah kalian ketik IP Address, kalian bisa tambahkan nama folder kalian setelah IP Address. seperti contoh disini saya menulis **192.168.43.7/prakerin/** lalu kalian klik file **test.txt** untuk melihat isi file tersebut.
 
+   ![](https://github.com/iniadelia/prakerin/blob/main/21.png)
+
 22. Dan bisa di lihat WebServer apache telah berhasil di install.
+
