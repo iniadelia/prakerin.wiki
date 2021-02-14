@@ -20,6 +20,8 @@ Alat dan bahan:
    ![](https://github.com/iniadelia/prakerin/blob/main/3.png)
 
 4. Untuk memasukkan ISO Debian kalian bisa klik **device** lalu **optical drive** dan klik pada bagian ISO Debian 9.5, jika sudah kalian bisa klik **Enter** untuk melanjutkan proses installasi dan tunggu hingga proses nya selesai.
+   
+   ![](https://github.com/iniadelia/prakerin/blob/main/4.png)
 
 5. Setelah itu masukkan perintah **apt-get install net-tools**.
 
