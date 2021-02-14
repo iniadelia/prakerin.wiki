@@ -76,6 +76,8 @@ Alat dan bahan:
    ![](https://github.com/iniadelia/prakerin/blob/main/17.png)
 
 18. Selanjutnya kita masuk ke direktori **html** dengan menggunakan perintah **cd html** dan ketikkan perintah **ls -lah** untuk menampilkan isi direktori prakerin yang telah di pindahkan tadi. bisa dilihat di bawah ini bahwa direktori **prakerin** sudah ada dalam **cd html**.
+ 
+   ![](https://github.com/iniadelia/prakerin/blob/main/18.png)
 
 19. Kemudian masukkan perintah **systemctl restart apache2** untuk merestart apache nya.
 
