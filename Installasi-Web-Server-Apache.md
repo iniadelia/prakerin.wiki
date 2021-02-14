@@ -41,6 +41,8 @@ Alat dan bahan:
 
 9. Kemudian masukkan perintah chmod -R 755_(nama file)_, karena disini nama file yang saya gunakan adalah prakerin maka perintahnya **chmod -R 755 prakerin**.
 
+   ![](https://github.com/iniadelia/prakerin/blob/main/9.png)
+
 10. Selanjutnya kalian masuk ke direktori yang tadi telah kita buat dengan menggunakan perintah **cd prakerin** dan kalian buat file baru. disini saya membuat file baru dengan nama test dengan menggunakan perintah **touch test.txt**.
 
 11. Lalu masuk ke file yang baru saja kalian buat dengan menggunakan perintah **nano test.txt**.
