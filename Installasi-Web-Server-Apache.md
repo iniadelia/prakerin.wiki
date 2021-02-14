@@ -45,53 +45,53 @@ Alat dan bahan:
 
 10. Selanjutnya kalian masuk ke direktori yang tadi telah kita buat dengan menggunakan perintah **cd prakerin** dan kalian buat file baru. disini saya membuat file baru dengan nama test dengan menggunakan perintah **touch test.txt**.
    
-   ![](https://github.com/iniadelia/prakerin/blob/main/10.png)
+    ![](https://github.com/iniadelia/prakerin/blob/main/10.png)
 
 11. Lalu masuk ke file yang baru saja kalian buat dengan menggunakan perintah **nano test.txt**.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/11.png)
+    ![](https://github.com/iniadelia/prakerin/blob/main/11.png)
 
 12. Kemudian kalian bisa masukkan atau ketikkan apa saja yang kalian mau. misalnya saya menulis **prakerin Web Server**, Jika sudah kalian bisa simpan dengan tekan **ctrl+x -y -Enter**.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/12.png)
+    ![](https://github.com/iniadelia/prakerin/blob/main/12.png)
 
 13. Selanjutnya kalian pindah direktori dengan perintah **cd /etc/apache2**, lalu **cd sites-available**. jika sudah kalian bisa masukkan perintah **ls -lah** untuk menampilkan file yang terdapat dalam direktori tersebut.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/13.png)
+    ![](https://github.com/iniadelia/prakerin/blob/main/13.png)
 
 14. Lalu copy file **000-default.conf** dengan menggunakan nama yang berbeda. disini saya akan meng-copy dengan menggunakan nama **prakerin.conf**. untuk meng-copy nya kalian bisa menggunakan perintah **cp 000-default.conf prakerin.conf**. lalu buka file yang telah di copy tadi dengan menggunakan perintah **nano prakerin.conf**.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/14.png)
+    ![](https://github.com/iniadelia/prakerin/blob/main/14.png)
 
 15. Selanjutnya kalian bisa menambahkan nama direktori yang telah di buat tadi pada bagian **document root**. karena tadi saya membuat dengan nama prakerin maka saya tambahkan **/prakerin** setelah **/html**. Jika sudah kalian bisa simpan dengan tekan **ctrl+x -y -Enter**.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/15.png)
+    ![](https://github.com/iniadelia/prakerin/blob/main/15.png)
 
 16. Kemudian masukkan perintah **a2ensite parkerin.conf** untuk mengaktifkan vhost yang telah di buat pada apache.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/16.png)
+    ![](https://github.com/iniadelia/prakerin/blob/main/16.png)
 
 17. Kemudian massukkan perintah **cd /var/www** untuk berpindah ke diktori**cd /var/www**. Lalu pindahkan direktori prakerin ke dalam folder html dengan menggunakan perintah **mv prakerin -t html** setelah itu ketikkan **ls -lah** untuk menampilkan isi direktori **/var/www**.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/17.png)
+    ![](https://github.com/iniadelia/prakerin/blob/main/17.png)
 
 18. Selanjutnya kita masuk ke direktori **html** dengan menggunakan perintah **cd html** dan ketikkan perintah **ls -lah** untuk menampilkan isi direktori prakerin yang telah di pindahkan tadi. bisa dilihat di bawah ini bahwa direktori **prakerin** sudah ada dalam **cd html**.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/18.png)
+    ![](https://github.com/iniadelia/prakerin/blob/main/18.png)
 
 19. Kemudian masukkan perintah **systemctl restart apache2** untuk merestart apache nya.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/19.png)
+    ![](https://github.com/iniadelia/prakerin/blob/main/19.png)
 
 20. Setelah itu kalian bisa buka web browser, disini saya buka chrome kemudian kalian tulis IP Address seperti contoh saya menulis IP Address saya yaitu **192.168.43.7**, lalu chrome akan menampilkan tampilan sebagai berikut.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/20.png)
+    ![](https://github.com/iniadelia/prakerin/blob/main/20.png)
 
 21. Kemudian setelah kalian ketik IP Address, kalian bisa tambahkan nama folder kalian setelah IP Address. seperti contoh disini saya menulis **192.168.43.7/prakerin/** lalu kalian klik file **test.txt** untuk melihat isi file tersebut.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/21.png)
+    ![](https://github.com/iniadelia/prakerin/blob/main/21.png)
 
 22. Dan bisa di lihat WebServer apache telah berhasil di install.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/22.png)
+    ![](https://github.com/iniadelia/prakerin/blob/main/22.png)
 
