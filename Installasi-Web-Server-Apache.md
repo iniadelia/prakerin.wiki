@@ -49,6 +49,8 @@ Alat dan bahan:
 
 11. Lalu masuk ke file yang baru saja kalian buat dengan menggunakan perintah **nano test.txt**.
 
+   ![](https://github.com/iniadelia/prakerin/blob/main/11.png)
+
 12. Kemudian kalian bisa masukkan atau ketikkan apa saja yang kalian mau. misalnya saya menulis **prakerin Web Server**, Jika sudah kalian bisa simpan dengan tekan **ctrl+x -y -Enter**.
 
 13. Selanjutnya kalian pindah direktori dengan perintah **cd /etc/apache2**, lalu **cd sites-available**. jika sudah kalian bisa masukkan perintah **ls -lah** untuk menampilkan file yang terdapat dalam direktori tersebut.
