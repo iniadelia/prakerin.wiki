@@ -65,6 +65,7 @@ Alat dan bahan:
 
 15. Selanjutnya kalian bisa menambahkan nama direktori yang telah di buat tadi pada bagian **document root**. karena tadi saya membuat dengan nama prakerin maka saya tambahkan **/prakerin** setelah **/html**. Jika sudah kalian bisa simpan dengan tekan **ctrl+x -y -Enter**.
 
+   ![](https://github.com/iniadelia/prakerin/blob/main/15.png)
 16. Kemudian masukkan perintah **a2ensite parkerin.conf** untuk mengaktifkan vhost yang telah di buat pada apache.
 
 17. Kemudian massukkan perintah **cd /var/www** untuk berpindah ke diktori**cd /var/www**. Lalu pindahkan direktori prakerin ke dalam folder html dengan menggunakan perintah **mv prakerin -t html** setelah itu ketikkan **ls -lah** untuk menampilkan isi direktori **/var/www**.
