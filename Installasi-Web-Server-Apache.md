@@ -85,6 +85,8 @@ Alat dan bahan:
 
 20. Setelah itu kalian bisa buka web browser, disini saya buka chrome kemudian kalian tulis IP Address seperti contoh saya menulis IP Address saya yaitu **192.168.43.7**, lalu chrome akan menampilkan tampilan sebagai berikut.
 
+   ![](https://github.com/iniadelia/prakerin/blob/main/20.png)
+
 21. Kemudian setelah kalian ketik IP Address, kalian bisa tambahkan nama folder kalian setelah IP Address. seperti contoh disini saya menulis **192.168.43.7/prakerin/** lalu kalian klik file **test.txt** untuk melihat isi file tersebut.
 
 22. Dan bisa di lihat WebServer apache telah berhasil di install.
