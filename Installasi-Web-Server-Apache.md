@@ -44,7 +44,7 @@ Alat dan bahan:
    ![](https://github.com/iniadelia/prakerin/blob/main/9.png)
 
 10. Selanjutnya kalian masuk ke direktori yang tadi telah kita buat dengan menggunakan perintah **cd prakerin** dan kalian buat file baru. disini saya membuat file baru dengan nama test dengan menggunakan perintah **touch test.txt**.
-
+   
    ![](https://github.com/iniadelia/prakerin/blob/main/10.png)
 
 11. Lalu masuk ke file yang baru saja kalian buat dengan menggunakan perintah **nano test.txt**.
@@ -76,7 +76,7 @@ Alat dan bahan:
    ![](https://github.com/iniadelia/prakerin/blob/main/17.png)
 
 18. Selanjutnya kita masuk ke direktori **html** dengan menggunakan perintah **cd html** dan ketikkan perintah **ls -lah** untuk menampilkan isi direktori prakerin yang telah di pindahkan tadi. bisa dilihat di bawah ini bahwa direktori **prakerin** sudah ada dalam **cd html**.
- 
+
    ![](https://github.com/iniadelia/prakerin/blob/main/18.png)
 
 19. Kemudian masukkan perintah **systemctl restart apache2** untuk merestart apache nya.
