@@ -37,7 +37,7 @@ Alat dan bahan:
 
 8. Lalu kalian bisa buat direktori baru, dan disini saya membuat direktori dengan nama file **prakerin**. dengan menggunakan perintah **mkdir -p prakerin**.
 
-   
+   ![](https://github.com/iniadelia/prakerin/blob/main/8.png)
 
 9. Kemudian masukkan perintah chmod -R 755_(nama file)_, karena disini nama file yang saya gunakan adalah prakerin maka perintahnya **chmod -R 755 prakerin**.
 
