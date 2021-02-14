@@ -24,6 +24,8 @@ Alat dan bahan:
    ![](https://github.com/iniadelia/prakerin/blob/main/4.png)
 
 5. Setelah itu masukkan perintah **apt-get install net-tools**.
+   
+   ![](https://github.com/iniadelia/prakerin/blob/main/5.png)
 
 6. Lalu ketikkan perintah **ifconfig** untuk melihat IP Address pada debian yang saat ini kalian gunakan untuk menginstall Apache.
 
