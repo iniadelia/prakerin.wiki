@@ -1,4 +1,4 @@
-Installasi Web Server Apache
+**Installasi Web Server Apache**
 
 Alat dan bahan:
 1. Aplikasi VirtualBox.
@@ -6,8 +6,10 @@ Alat dan bahan:
 3. Debian 9.5 yang sudah terinstall.
 4. Aplikasi Browser. 
 
-Langkah-langkah installasi:
+**Langkah-langkah installasi:**
 1. Pertama kalian buka Debian 9.5 yang sebelumnya sudah terinstall di VirtualBox. Kemudian kalian bisa login dengan Username dan Password, dan juga masukkan perintah **su** lalu masukkan password kembali.
+
+   ![](https://github.com/iniadelia/prakerin/blob/main/1.png)
 
 2. Setelah itu masukkan perintah **apt-get install apache2** untuk menginstall apache lalu ketik **y**.
 
