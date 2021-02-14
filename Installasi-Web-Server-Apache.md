@@ -12,6 +12,8 @@ Alat dan bahan:
    ![](https://github.com/iniadelia/prakerin/blob/main/1.png)
 
 2. Setelah itu masukkan perintah **apt-get install apache2** untuk menginstall apache lalu ketik **y**.
+  
+   ![](https://github.com/iniadelia/prakerin/blob/main/2.png)
 
 3. Kemudian akan ada perintah untuk memasukkan ISO Debian.
 
