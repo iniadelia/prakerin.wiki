@@ -73,6 +73,8 @@ Alat dan bahan:
 
 17. Kemudian massukkan perintah **cd /var/www** untuk berpindah ke diktori**cd /var/www**. Lalu pindahkan direktori prakerin ke dalam folder html dengan menggunakan perintah **mv prakerin -t html** setelah itu ketikkan **ls -lah** untuk menampilkan isi direktori **/var/www**.
 
+   ![](https://github.com/iniadelia/prakerin/blob/main/17.png)
+
 18. Selanjutnya kita masuk ke direktori **html** dengan menggunakan perintah **cd html** dan ketikkan perintah **ls -lah** untuk menampilkan isi direktori prakerin yang telah di pindahkan tadi. bisa dilihat di bawah ini bahwa direktori **prakerin** sudah ada dalam **cd html**.
 
 19. Kemudian masukkan perintah **systemctl restart apache2** untuk merestart apache nya.
