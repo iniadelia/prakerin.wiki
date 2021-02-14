@@ -33,6 +33,8 @@ Alat dan bahan:
 
 7. Kemudian masukkan Perintah **cd /var/www/** untuk berpindah ke direktori tersebut, kemudian ketik **ls -lah** untuk menampilkan isi direktori tersebut.
 
+   ![](https://github.com/iniadelia/prakerin/blob/main/7.png)
+
 8. Lalu kalian bisa buat direktori baru, dan disini saya membuat direktori dengan nama file **prakerin**. dengan menggunakan perintah **mkdir -p prakerin**.
 
 9. Kemudian masukkan perintah chmod -R 755_(nama file)_, karena disini nama file yang saya gunakan adalah prakerin maka perintahnya **chmod -R 755 prakerin**.
