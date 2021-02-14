@@ -93,3 +93,5 @@ Alat dan bahan:
 
 22. Dan bisa di lihat WebServer apache telah berhasil di install.
 
+   ![](https://github.com/iniadelia/prakerin/blob/main/22.png)
+
