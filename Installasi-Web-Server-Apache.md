@@ -21,6 +21,8 @@ Alat dan bahan:
 
    Jika sudah kemudian kalian masukkan perintah **apt-get update** untuk meng update paket tersebut.
 
+   ![](https://github.com/iniadelia/prakerin/blob/main/update.png)
+
 4. Jika sudah kalian masukkan perintah **apt-get install apache2** untuk menginstall apache lalu ketik **y**.
   
    ![](https://github.com/iniadelia/prakerin/blob/main/2.png)
