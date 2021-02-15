@@ -17,6 +17,8 @@ Alat dan bahan:
 
 3. Setelah itu kalian bisa isi repository seperti contoh di bawah ini. disini saya menggunakan repository kambing.ui dan kalian bisa copy di [Repository debian](https://www.linuxsec.org/2019/08/repository-lokal-debian-buster.html). Jika sudah kalian bisa simpan dengan tekan **ctrl+x -y -Enter**.
 
+   ![](https://github.com/iniadelia/prakerin/blob/main/sources.png)
+
    Jika sudah kemudian kalian masukkan perintah **apt-get update** untuk meng update paket tersebut.
 
 4. Jika sudah kalian masukkan perintah **apt-get install apache2** untuk menginstall apache lalu ketik **y**.
