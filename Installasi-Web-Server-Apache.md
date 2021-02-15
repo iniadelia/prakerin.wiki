@@ -11,17 +11,13 @@ Alat dan bahan:
 
    ![](https://github.com/iniadelia/prakerin/blob/main/1.png)
 
-2. Setelah itu masukkan perintah **apt-get install apache2** untuk menginstall apache lalu ketik **y**.
+2. Setelah itu kalian masukkan perintah **nano /etc/apt/sources.list**.
+
+3. Setelah itu kalian bisa isi repository seperti contoh di bawah ini. disini saya menggunakan repository kambing.ui dan kalia bisa copy di [Repository debian](https://www.linuxsec.org/2019/08/repository-lokal-debian-buster.html)
+
+4. Jika sudah kalian masukkan perintah **apt-get install apache2** untuk menginstall apache lalu ketik **y**.
   
    ![](https://github.com/iniadelia/prakerin/blob/main/2.png)
-
-3. Kemudian akan ada perintah untuk memasukkan ISO Debian.
-
-   ![](https://github.com/iniadelia/prakerin/blob/main/3.png)
-
-4. Untuk memasukkan ISO Debian kalian bisa klik **device** lalu **optical drive** dan klik pada bagian ISO Debian 9.5, jika sudah kalian bisa klik **Enter** untuk melanjutkan proses installasi dan tunggu hingga proses nya selesai.
-   
-   ![](https://github.com/iniadelia/prakerin/blob/main/4.png)
 
 5. Setelah itu masukkan perintah **apt-get install net-tools**.
    
