@@ -4,14 +4,15 @@ Alat dan bahan:
 1. Aplikasi VirtualBox.
 2. File ISO debian 9.5 DVD-1.
 3. Debian 9.5 yang sudah terinstall.
-4. Aplikasi Browser. 
+4. Aplikasi Remote Server Putty
+5. Aplikasi Browser. 
 
 **Langkah-langkah installasi:**
 1. Pertama kalian buka Debian 9.5 yang sebelumnya sudah terinstall di VirtualBox. Kemudian kalian bisa login dengan Username dan Password, dan juga masukkan perintah **su** lalu masukkan password kembali.
 
    ![](https://github.com/iniadelia/prakerin/blob/main/1.png)
 
-2. Setelah itu kalian masukkan perintah **nano /etc/apt/sources.list**.
+2. setelah itu kalian buka Putty dan masukkan perintah **nano /etc/apt/sources.list**.
 
    ![](https://github.com/iniadelia/prakerin/blob/main/sources.png)
 
@@ -31,11 +32,11 @@ Alat dan bahan:
    
    ![](https://github.com/iniadelia/prakerin/blob/main/5.png)
 
-6. Lalu ketikkan perintah **ifconfig** untuk melihat IP Address pada debian yang saat ini kalian gunakan untuk menginstall Apache.
+6. Lalu kalian kembali ke Debian dan ketikkan perintah **ifconfig** untuk melihat IP Address pada debian yang saat ini kalian gunakan untuk menginstall Apache.
  
    ![](https://github.com/iniadelia/prakerin/blob/main/6.png)
 
-7. Kemudian masukkan Perintah **cd /var/www/** untuk berpindah ke direktori tersebut, kemudian ketik **ls -lah** untuk menampilkan isi direktori tersebut.
+7. Kemudian kalian kembali lagi ke putty dan masukkan Perintah **cd /var/www/** untuk berpindah ke direktori tersebut, kemudian ketik **ls -lah** untuk menampilkan isi direktori tersebut.
 
    ![](https://github.com/iniadelia/prakerin/blob/main/7.png)
 
