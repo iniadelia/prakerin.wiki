@@ -1,6 +1,6 @@
 1.  **su command**
 
-Perintah **su** di gunakan untuk masuk ke super user / root dengan memasukkan password root nya.
+ Perintah **su** di gunakan untuk masuk ke super user / root dengan memasukkan password root nya.
  
  Perintah: **su**
  
@@ -8,7 +8,7 @@ Perintah **su** di gunakan untuk masuk ke super user / root dengan memasukkan pa
     
 2.  **id command**
 
-Perintah **id** di gunakan untuk melihat identitas diri(nomor id dan group id).
+ Perintah **id** di gunakan untuk melihat identitas diri(nomor id dan group id).
 
  Perintah: **id**
 
@@ -16,7 +16,7 @@ Perintah **id** di gunakan untuk melihat identitas diri(nomor id dan group id).
 
 3. **hostname command** 
 
-Perintah **hostname** di gunakan untuk menampilkan nama host/network.
+ Perintah **hostname** di gunakan untuk menampilkan nama host/network.
 
  Perintah: **hostname**
 
@@ -24,30 +24,29 @@ Perintah **hostname** di gunakan untuk menampilkan nama host/network.
 
 4. **uname command** 
 
-Perintah **uname** di gunakan untuk menampilkan informasi sistem operasi.
+ Perintah **uname** di gunakan untuk menampilkan informasi sistem operasi.
+  
+ Perintah: **uname**
 
-    Perintah: **uname**
+ ![](https://github.com/iniadelia/prakerin/blob/main/uname.png)
 
-5. w command
+5. **w command**
 
-Perintah w di gunakan untuk menampilkan informasi tentang user yang saat ini masuk dan apa saja yang di lakukan setiap user.
+ Perintah **w** di gunakan untuk menampilkan informasi tentang user yang saat ini masuk dan apa saja yang di lakukan setiap user.
 
- Perintah: w
+ Perintah: **w**
  
  ![](https://github.com/iniadelia/prakerin/blob/main/w.png)
 
+6. **who command **
 
+ Perintah **who** di gunakan untuk menampilkan siapa saja yang sedang login atau menampilkan user yang saat ini sedang di pakai.
+   
+ Perintah: **who**
 
-6. who command 
+ ![](https://github.com/iniadelia/prakerin/blob/main/who.png)
 
-Perintah who  di gunakan untuk menampilkan siapa saja yang sedang login atau menampilkan user yang saat ini sedang di pakai.
-
-    Perintah: who
-![](https://github.com/iniadelia/prakerin/blob/main/who.png)
-
-
-
-7. cd command
+7. **cd command**
 
 Perintah cd di gunakan untuk masuk ke direktori  atau folder yang di inginkan.
 
