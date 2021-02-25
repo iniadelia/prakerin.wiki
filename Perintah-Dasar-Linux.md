@@ -254,7 +254,8 @@ Tekan Q untuk end
  Perintah: **userdel namauser**
 
  Contoh: **userdel tugas**
-
+ 
+ ![](https://github.com/iniadelia/prakerin/blob/main/userdel.png)
 
 **29. groupdel command**
 
