@@ -58,7 +58,7 @@
 
 8. **mkdir command** 
 
-Perintah **mkdir** di gunakan untuk membuat folder.
+ Perintah **mkdir** di gunakan untuk membuat folder.
 
  Perintah: **mkdir namafolder**
  
@@ -92,20 +92,19 @@ Perintah **mkdir** di gunakan untuk membuat folder.
  
  ![](https://github.com/iniadelia/prakerin/blob/main/ifconfig.png)
 
-Atau bisa juga menggunakan perintah **ip a** untuk mengetahui IP network yang sedang terkoneksi.\
+Atau bisa juga menggunakan perintah **ip a** untuk mengetahui IP network yang sedang terkoneksi.
     
  Perintah: **ip a**
 
  ![](https://github.com/iniadelia/prakerin/blob/main/ip%20a.png)
 
-
 12. **ls command**
 
-Perintah **ls** di gunakan untuk menampilkan isi dari direktori yang di gunakan saat ini.
+ Perintah **ls** di gunakan untuk menampilkan isi dari direktori yang di gunakan saat ini.  
 
  Perintah: **ls**
 
-
+ ![](https://github.com/iniadelia/prakerin/blob/main/ls.png)
 
 13. **touch command**
 
