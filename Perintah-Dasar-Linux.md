@@ -1,4 +1,4 @@
-1.  **su command**
+**1.  su command**
 
  Perintah **su** di gunakan untuk masuk ke super user / root dengan memasukkan password root nya.
  
@@ -6,7 +6,7 @@
  
  ![](https://github.com/iniadelia/prakerin/blob/main/su.png)
     
-2.  **id command**
+**2.  id command**
 
  Perintah **id** di gunakan untuk melihat identitas diri(nomor id dan group id).
 
@@ -14,7 +14,7 @@
 
  ![](https://github.com/iniadelia/prakerin/blob/main/id.png)
 
-3. **hostname command** 
+**3. hostname command**
 
  Perintah **hostname** di gunakan untuk menampilkan nama host/network.
 
@@ -22,7 +22,7 @@
 
  ![](https://github.com/iniadelia/prakerin/blob/main/hostname.png)
 
-4. **uname command** 
+**4. uname command**
 
  Perintah **uname** di gunakan untuk menampilkan informasi sistem operasi.
   
@@ -30,7 +30,7 @@
 
  ![](https://github.com/iniadelia/prakerin/blob/main/uname.png)
 
-5. **w command**
+**5. w command**
 
  Perintah **w** di gunakan untuk menampilkan informasi tentang user yang saat ini masuk dan apa saja yang di lakukan setiap user.
 
@@ -38,7 +38,7 @@
  
  ![](https://github.com/iniadelia/prakerin/blob/main/w.png)
 
-6. **who command**
+**6. who command**
 
  Perintah **who** di gunakan untuk menampilkan siapa saja yang sedang login atau menampilkan user yang saat ini sedang di pakai.
    
@@ -46,7 +46,7 @@
 
  ![](https://github.com/iniadelia/prakerin/blob/main/who.png)
 
-7. **cd command**
+**7. cd command**
 
  Perintah **cd** di gunakan untuk masuk ke direktori  atau folder yang di inginkan.
 
@@ -56,7 +56,7 @@
 
  ![](https://github.com/iniadelia/prakerin/blob/main/cd.png)
 
-8. **mkdir command** 
+**8. mkdir command**
 
  Perintah **mkdir** di gunakan untuk membuat folder.
 
@@ -66,7 +66,7 @@
  
 ![](https://github.com/iniadelia/prakerin/blob/main/mkdir.png)
 
-9. **rm command** 
+**9. rm command **
 
  Perintah **rmdir** di gunakan untuk menghapus folder yang telah di buat.
 
@@ -76,7 +76,7 @@
 
  ![](https://github.com/iniadelia/prakerin/blob/main/rmdir.png)
 
-10. **pwd command** 
+**10. pwd command**
 
  Perintah **pwd** di gunakan untuk mencari path dari direktori(folder) yang di gunakan saat ini.
 
@@ -84,7 +84,7 @@
 
  ![](https://github.com/iniadelia/prakerin/blob/main/pwd.png)
 
-11. **ifconfig command**
+**11. ifconfig command**
 
  Perintah **ifconfig** di gunakan untuk melihat IP yang sedang terkoneksi dan network device apa saja yang tersedia.       
 
@@ -98,7 +98,7 @@ Atau bisa juga menggunakan perintah **ip a** untuk mengetahui IP network yang se
 
  ![](https://github.com/iniadelia/prakerin/blob/main/ip%20a.png)
 
-12. **ls command**
+**12. ls command**
 
  Perintah **ls** di gunakan untuk menampilkan isi dari direktori yang di gunakan saat ini.  
 
@@ -106,7 +106,7 @@ Atau bisa juga menggunakan perintah **ip a** untuk mengetahui IP network yang se
 
  ![](https://github.com/iniadelia/prakerin/blob/main/ls.png)
 
-13. **touch command**
+**13. touch command**
 
  Perintah **touch** di gunakan untuk membuat file baru.
 
@@ -116,7 +116,7 @@ Atau bisa juga menggunakan perintah **ip a** untuk mengetahui IP network yang se
  
  ![](https://github.com/iniadelia/prakerin/blob/main/touch.png)
 
-14. **nano command**
+**14. nano command**
 
  Perintah **nano** di gunakan untuk membuka dan mengedit isi dari sebuah file.
 
@@ -130,7 +130,7 @@ Menampilkan tampilan seperti gambar di bawah
 
  ![](https://github.com/iniadelia/prakerin/blob/main/hasil%20nano.png)
 
-15. **cp command**
+**15. cp command**
 
  Perintah **cp** di gunakan untuk meng-copy atau menyalin file tau folder.
 
@@ -140,7 +140,7 @@ Menampilkan tampilan seperti gambar di bawah
 
  ![](https://github.com/iniadelia/prakerin/blob/main/cp.png)
 
-16. **mv command** 
+**16. mv command **
 
  Perintah **mv** di gunakan untuk memindahkan file.
 
@@ -150,7 +150,7 @@ Menampilkan tampilan seperti gambar di bawah
 
  ![](https://github.com/iniadelia/prakerin/blob/main/mv.png)
 
-17. **echo command** 
+**17. echo command**
 
  Perintah **echo** di gunakan untuk menambahkan beberapa data ke dalam sebuah file.
 
@@ -160,7 +160,7 @@ Menampilkan tampilan seperti gambar di bawah
 
  ![](https://github.com/iniadelia/prakerin/blob/main/echo.png)
 
-18. **less command**
+**18. less command**
 
  Perintah **less** di gunakan untuk menampilkan konten file atau output dari suatu file atau folder.
 
@@ -172,7 +172,7 @@ Tekan Q untuk end
  
  ![](https://github.com/iniadelia/prakerin/blob/main/less.png)
 
-19. **cat command** 
+**19. cat command**
 
  Perintah **cat** di gunakan untuk menampilkan isi file.
        
@@ -180,7 +180,7 @@ Tekan Q untuk end
  
  ![](https://github.com/iniadelia/prakerin/blob/main/catetc.png1.png.png)
 
-20.  **df command**
+**20.  df command**
 
  Perintah **df**  di gunakan untuk mendapatkan laporan tentang penggunaan disk space sistem.
  
@@ -188,14 +188,15 @@ Tekan Q untuk end
  
  ![](https://github.com/iniadelia/prakerin/blob/main/df%20-h.png)
 
-21. **du command**
+**21. du command**
 
  Perintah **du **digunakan untuk mengecek seberapa banyak space yang digunakan oleh suatu file atau direktori.
  
  Perintah: **du**
- ![](https://github.com/iniadelia/prakerin/blob/main/du.png)
+ 
+![](https://github.com/iniadelia/prakerin/blob/main/du.png)
 
-22. **clear command**
+**22. clear command**
 
  Perintah **clear** digunakan untuk membersihkan layar.
 
@@ -203,7 +204,7 @@ Tekan Q untuk end
 
  ![](https://github.com/iniadelia/prakerin/blob/main/clear.png)
 
-23. **history command**
+**23. history command**
 
  Perintah **history** digunakan untuk melihat riwayat perintah yang sudah pernah di gunakan sebelumnya.
 
@@ -211,7 +212,7 @@ Tekan Q untuk end
  
  ![](https://github.com/iniadelia/prakerin/blob/main/history.png)
 
-24.** lspci command**
+**24. lspci command**
 
  Perintah **lspci** digunakan untuk melihat spesifikasi hardware dari perangkat yang sedang di gunakan.
 
@@ -219,7 +220,7 @@ Tekan Q untuk end
 
  ![](https://github.com/iniadelia/prakerin/blob/main/lspci.png)
 
-25. **lsusb command**
+**25. lsusb command**
  
  Perintah **lsusb** digunakan untuk menampilkan list perangkat yang ada di port usb.
     
@@ -227,44 +228,50 @@ Tekan Q untuk end
  
  ![](https://github.com/iniadelia/prakerin/blob/main/lsusb.png)
 
-26. useradd command
-Perintah useradd digunakan untuk membuat user baru.
+**26. useradd command**
 
-    Perintah: useradd namauser
+ Perintah **useradd** digunakan untuk membuat user baru.
 
-    Contoh: useradd tugas
+ Perintah: **useradd namauser**
 
+ Contoh: **useradd tugas**
 
-27. groupadd command
-Perintah groupadd digunakan untuk menambahkan grup baru.
+ ![](https://github.com/iniadelia/prakerin/blob/main/useradd.png)
 
-    Perintah: groupadd namagrup
+**27. groupadd command**
 
-    Contoh: groupadd kumpulan_tugas
+ Perintah **groupadd **digunakan untuk menambahkan grup baru.
 
+ Perintah: **groupadd namagrup**
 
-28. userdel command
-Perintah userdel digunakan untuk menghapus user yang sudah pernah di buat.
-
-    Perintah: userdel namauser
-
-    Contoh: userdel tugas
+ Contoh: **groupadd kumpulan_tugas**
 
 
-29. groupdel command
-Perintah groupdel digunakan untuk membuat user baru.
+**28. userdel command**
 
-    Perintah: groupdel namagrup
+ Perintah **userdel** digunakan untuk menghapus user yang sudah pernah di buat.
 
-    Contoh:  groupadd kumpulan_tugas
+ Perintah: **userdel namauser**
+
+ Contoh: **userdel tugas**
 
 
-30. chmod command
-Perintah chmod digunakan untuk mengubah mode dari file atau folder atau memodifikasi permission (hak akses) pada sebuah file atau folder. 
+**29. groupdel command**
 
-    Perintah: chmod 755 namafile
+ Perintah **groupdel** digunakan untuk membuat user baru.
 
-    Contoh:  chmod 755 prakerin.txt
+ Perintah: **groupdel namagrup**
+
+ Contoh: **groupadd kumpulan_tugas**
+
+
+**30. chmod command**
+
+ Perintah **chmod **digunakan untuk mengubah mode dari file atau folder atau memodifikasi permission (hak akses) pada sebuah file atau folder. 
+
+ Perintah: **chmod 755 namafile**
+
+ Contoh:  **chmod 755 prakerin.txt**
 
 31. chown command
 Perintah chown digunakan untuk mengubah kepemilikan pada suatu file atau folder kepada user tertentu.
