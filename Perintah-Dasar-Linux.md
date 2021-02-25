@@ -128,7 +128,7 @@ Atau bisa juga menggunakan perintah **ip a** untuk mengetahui IP network yang se
 
 Menampilkan tampilan seperti gambar di bawah
 
-
+ ![](https://github.com/iniadelia/prakerin/blob/main/hasil%20nano.png)
 
 15. **cp command**
 
@@ -140,13 +140,13 @@ Menampilkan tampilan seperti gambar di bawah
 
  ![](https://github.com/iniadelia/prakerin/blob/main/cp.png)
 
-16. mv command 
+16. **mv command** 
 
-Perintah mv di gunakan untuk memindahkan file.
+ Perintah **mv** di gunakan untuk memindahkan file.
 
-       Perintah: mv asal file tujuan file
+ Perintah: **mv asal file tujuan file**
 
-       Contoh: mv adel.txt /home/adel
+ Contoh: **mv adel.txt /home/adel**
 
 
 
