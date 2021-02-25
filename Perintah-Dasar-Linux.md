@@ -312,7 +312,7 @@ Tekan Q untuk end
 
  Perintah: **apt-get install**
 
- Contoh: ** apt-get install zip**
+ Contoh: **apt-get install zip**
 
  ![](https://github.com/iniadelia/prakerin/blob/main/apt-get%20install%20zip.png)
 
@@ -404,7 +404,7 @@ Tekan Q untuk end
 
  Perintah: **find -name namafile**
 
- Contoh: **find -name laporan_adel.txt **
+ Contoh: **find -name laporan_adel.txt**
 
  ![](https://github.com/iniadelia/prakerin/blob/main/find.png)
 
