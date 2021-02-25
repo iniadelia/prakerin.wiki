@@ -322,7 +322,7 @@ Perintah apt-get remove digunakan untuk menghapus installasi paket.
 
     Contoh: apt-get remove zip
 
-
+![](https://github.com/iniadelia/prakerin/blob/main/apt-get%20remove%20zip.png)
 36. ps ax command
 
 Perintah ps ax digunakan untuk menampilkan insformasi proses yang sedang berjalan.
