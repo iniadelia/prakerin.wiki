@@ -74,13 +74,13 @@ Perintah **rmdir** di gunakan untuk menghapus folder yang telah di buat.
 
     Contoh: **rmdir adel**
 
-
-
 10. **pwd command** 
 
-Perintah **pwd** di gunakan untuk mencari path dari direktori(folder) yang di gunakan saat ini.
+ Perintah **pwd** di gunakan untuk mencari path dari direktori(folder) yang di gunakan saat ini.
 
-      Perintah: **pwd**
+ Perintah: **pwd**
+
+ ![](https://github.com/iniadelia/prakerin/blob/main/pwd.png)
 
 
 
