@@ -394,7 +394,7 @@ Perintah wget digunakan untuk mengundul file dari berbagai web server yang ada d
 
     Contoh: wget -c http://kambing.ui.ac.id/iso/debian/9.5.0/i386/iso-dvd/
 
-
+![](https://github.com/iniadelia/prakerin/blob/main/wget.png)
 
 44.  find command
 Perintah find di gunakan untuk mencari  file dan direktori.
