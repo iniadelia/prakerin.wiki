@@ -224,7 +224,8 @@ Tekan Q untuk end
  Perintah **lsusb** digunakan untuk menampilkan list perangkat yang ada di port usb.
     
  Perintah: **lsusb**
-
+ 
+ ![](https://github.com/iniadelia/prakerin/blob/main/lsusb.png)
 
 26. useradd command
 Perintah useradd digunakan untuk membuat user baru.
