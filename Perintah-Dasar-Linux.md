@@ -124,7 +124,7 @@ Atau bisa juga menggunakan perintah **ip a** untuk mengetahui IP network yang se
 
  Contoh: **nano laporan_adel.txt**
 
-
+ ![](https://github.com/iniadelia/prakerin/blob/main/nano.png)
 
 Menampilkan tampilan seperti gambar di bawah
 
