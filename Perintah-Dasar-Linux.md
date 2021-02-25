@@ -14,22 +14,19 @@ Perintah **id** di gunakan untuk melihat identitas diri(nomor id dan group id).
 
  ![](https://github.com/iniadelia/prakerin/blob/main/id.png)
 
-
-
-
-3. **hostname command **
+3. **hostname command** 
 
 Perintah **hostname** di gunakan untuk menampilkan nama host/network.
 
-     Perintah: **hostname**
+ Perintah: **hostname**
 
+ ![](https://github.com/iniadelia/prakerin/blob/main/hostname.png)
 
+4. **uname command** 
 
-4. uname command 
+Perintah **uname** di gunakan untuk menampilkan informasi sistem operasi.
 
-Perintah uname di gunakan untuk menampilkan informasi sistem operasi.
-
-    Perintah: uname
+    Perintah: **uname**
 
 5. w command
 
