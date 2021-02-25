@@ -56,31 +56,31 @@
 
  ![](https://github.com/iniadelia/prakerin/blob/main/cd.png)
 
-8. mkdir command 
+8. **mkdir command** 
 
-Perintah mkdir di gunakan untuk membuat folder.
+Perintah **mkdir** di gunakan untuk membuat folder.
 
-    Perintah: mkdir namafolder
+ Perintah: **mkdir namafolder**
+ 
+ Contoh: **mkdir adel**
+ 
+![](https://github.com/iniadelia/prakerin/blob/main/mkdir.png)
 
-    Contoh: mkdir adel
+9. **rm command** 
+
+Perintah **rmdir** di gunakan untuk menghapus folder yang telah di buat.
+
+    Perintah: **rmdir namafolder**
+
+    Contoh: **rmdir adel**
 
 
 
-9. rm command 
+10. **pwd command** 
 
-Perintah rmdir di gunakan untuk menghapus folder yang telah di buat.
+Perintah **pwd** di gunakan untuk mencari path dari direktori(folder) yang di gunakan saat ini.
 
-    Perintah: rmdir namafolder
-
-    Contoh: rmdir adel
-
-
-
-10. pwd command 
-
-Perintah pwd di gunakan untuk mencari path dari direktori(folder) yang di gunakan saat ini.
-
-      Perintah: pwd
+      Perintah: **pwd**
 
 
 
