@@ -291,6 +291,7 @@ Perintah chown digunakan untuk mengubah kepemilikan pada suatu file atau folder 
  Perintah apt-get update digunakan untuk memperbarui indeks paket.
 
     Perintah: apt-get update
+![](https://github.com/iniadelia/prakerin/blob/main/update.png)
 
 
 33. apt search command
