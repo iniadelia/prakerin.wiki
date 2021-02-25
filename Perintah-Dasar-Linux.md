@@ -375,7 +375,7 @@ Perintah gzip digunakan untuk mengarsip dan mengkompres file apapun ke dalam for
 
     Contoh: gzip  comandline.zip
 
-
+![](https://github.com/iniadelia/prakerin/blob/main/gzip.png)
 
 42.  tail command
 Perintah tail digunakan untuk menampilkan sepuuluh baris terakhir dari suatu file.
