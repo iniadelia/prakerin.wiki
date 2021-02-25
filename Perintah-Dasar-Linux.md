@@ -275,6 +275,8 @@ Tekan Q untuk end
  Perintah: **chmod 755 namafile**
 
  Contoh:  **chmod 755 prakerin.txt**
+ 
+ ![](https://github.com/iniadelia/prakerin/blob/main/chnod.png)
 
 31. chown command
 Perintah chown digunakan untuk mengubah kepemilikan pada suatu file atau folder kepada user tertentu.
