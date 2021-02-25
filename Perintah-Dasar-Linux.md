@@ -311,7 +311,7 @@ Perintah apt-get install digunakan untuk menginstall paket.
     Perintah: apt-get install 
 
     Contoh: apt-get install zip
-
+![](https://github.com/iniadelia/prakerin/blob/main/apt-get%20install%20zip.png)
 
 35. apt-get remove command
 
