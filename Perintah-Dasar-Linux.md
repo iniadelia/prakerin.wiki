@@ -201,7 +201,7 @@ Tekan Q untuk end
 
  Perintah: **clear**
 
-
+ ![](https://github.com/iniadelia/prakerin/blob/main/clear.png)
 
 23. **history command**
 
@@ -210,17 +210,19 @@ Tekan Q untuk end
  Perintah: **history**
 
 
-24. lspci command
-Perintah lspci digunakan untuk melihat spesifikasi hardware dari perangkat yang sedang di gunakan.
+24.** lspci command**
 
-    Perintah: lspci
+ Perintah **lspci** digunakan untuk melihat spesifikasi hardware dari perangkat yang sedang di gunakan.
+
+ Perintah: **lspci**
 
 
 
-25. lsusb command
-Perintah lsusb digunakan untuk menampilkan list perangkat yang ada di port usb.
-
-    Perintah: lsusb
+25. **lsusb command**
+ 
+ Perintah **lsusb** digunakan untuk menampilkan list perangkat yang ada di port usb.
+    
+ Perintah: **lsusb**
 
 
 26. useradd command
