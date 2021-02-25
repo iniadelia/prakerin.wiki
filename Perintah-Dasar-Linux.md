@@ -245,7 +245,8 @@ Tekan Q untuk end
  Perintah: **groupadd namagrup**
 
  Contoh: **groupadd kumpulan_tugas**
-
+ 
+ ![](https://github.com/iniadelia/prakerin/blob/main/grup%20add.png)
 
 **28. userdel command**
 
