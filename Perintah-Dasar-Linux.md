@@ -402,6 +402,7 @@ Perintah find di gunakan untuk mencari  file dan direktori.
       Perintah: find -name namafile
 
       Contoh: find -name laporan_adel.txt 
+![](https://github.com/iniadelia/prakerin/blob/main/find.png)
 
 
 45. reboot command
