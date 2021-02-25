@@ -364,7 +364,7 @@ Perintah tar digunakan untuk mengompress serangkaian file dan folder.
 
 
       Contoh: tar -czf comandline.tar.gz comandline
-
+![](https://github.com/iniadelia/prakerin/blob/main/tar.png)
 
 
 41. gzip command
