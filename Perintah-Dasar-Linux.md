@@ -283,8 +283,8 @@ Perintah chown digunakan untuk mengubah kepemilikan pada suatu file atau folder 
 
     Perintah: chwon -R user:group namafile
 
-    Contoh:  chowm -R adel:prakerin1 laporan_adel.txt
-
+    Contoh:  chown -R adel:prakerin1 laporan_adel.txt
+![](https://github.com/iniadelia/prakerin/blob/main/chwon.png)
 
 32. apt-get update command
 
