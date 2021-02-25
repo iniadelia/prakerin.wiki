@@ -266,6 +266,7 @@ Tekan Q untuk end
 
  Contoh: **groupadd kumpulan_tugas**
 
+ ![](https://github.com/iniadelia/prakerin/blob/main/grupdel.png)
 
 **30. chmod command**
 
