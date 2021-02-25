@@ -335,6 +335,7 @@ Perintah ps ax digunakan untuk menampilkan insformasi proses yang sedang berjala
 Perintah man digunakan untuk mencari intruksi manual dari perintah yang di cari.
 
     Perintah: man
+![](https://github.com/iniadelia/prakerin/blob/main/man.png)
 
 
 
