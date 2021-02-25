@@ -270,7 +270,7 @@ Tekan Q untuk end
 
 **30. chmod command**
 
- Perintah **chmod **digunakan untuk mengubah mode dari file atau folder atau memodifikasi permission (hak akses) pada sebuah file atau folder. 
+ Perintah **chmod** digunakan untuk mengubah mode dari file atau folder atau memodifikasi permission (hak akses) pada sebuah file atau folder. 
 
  Perintah: **chmod 755 namafile**
 
@@ -293,15 +293,14 @@ Tekan Q untuk end
  Perintah **apt-get update** digunakan untuk memperbarui indeks paket.
 
  Perintah: **apt-get update**
-![](https://github.com/iniadelia/prakerin/blob/main/apt-get%20update.png)
-
-![](https://github.com/iniadelia/prakerin/blob/main/update.png)
+ 
+ ![](https://github.com/iniadelia/prakerin/blob/main/apt-get%20update.png)
 
 **33. apt search command**
 
- Perintah **apt search **digunakan untuk mencari paket yang cocok dalam daftar paket yang tersedia.
+ Perintah **apt search** digunakan untuk mencari paket yang cocok dalam daftar paket yang tersedia.
 
- Perintah: **apt search **
+ Perintah: **apt search**
 
  Contoh: **apt search zip**
 
@@ -345,7 +344,7 @@ Tekan Q untuk end
 
 **38. zip command**
 
- Perintah **zip **digunakan untuk meng-compress file ke arsip zip.
+ Perintah **zip** digunakan untuk meng-compress file ke arsip zip.
 
  Perintah: **zip -r namafile folder**
 
