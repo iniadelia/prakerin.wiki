@@ -217,7 +217,7 @@ Tekan Q untuk end
 
  Perintah: **lspci**
 
-
+ ![](https://github.com/iniadelia/prakerin/blob/main/lspci.png)
 
 25. **lsusb command**
  
