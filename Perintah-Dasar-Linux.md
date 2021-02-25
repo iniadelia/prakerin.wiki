@@ -169,21 +169,26 @@ Menampilkan tampilan seperti gambar di bawah
  Contoh: **less laporan_adel.txt**
 
 Tekan Q untuk end
+ ![](https://github.com/iniadelia/prakerin/blob/main/less.png)
+
+19. **cat command** 
+
+ Perintah **cat** di gunakan untuk menampilkan isi file.
+       
+ Perintah: **cat /etc/group**
 
 
+20.  **df command**
 
-19. cat command 
-Perintah cat di gunakan untuk menampilkan isi file.
-       Perintah: cat /etc/group
+ Perintah **df**  di gunakan untuk mendapatkan laporan tentang penggunaan disk space sistem.
+ 
+ Perintah: **df -h**
 
+21. **du command**
 
-20.  df command
-Perintah df  di gunakan untuk mendapatkan laporan tentang penggunaan disk space sistem.
-    Perintah: df -h
-
-21. du command
-Perintah du digunakan untuk mengecek seberapa banyak space yang digunakan oleh suatu file atau direktori.
-    Perintah: du
+ Perintah **du **digunakan untuk mengecek seberapa banyak space yang digunakan oleh suatu file atau direktori.
+ 
+ Perintah: **du**
 
 22. clear command
 Perintah clear digunakan untuk membersihkan layar.
