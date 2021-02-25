@@ -132,13 +132,13 @@ Menampilkan tampilan seperti gambar di bawah
 
 15. **cp command**
 
-Perintah **cp** di gunakan untuk meng-copy atau menyalin file tau folder.
+ Perintah **cp** di gunakan untuk meng-copy atau menyalin file tau folder.
 
-       Perintah: **cp asal file tujuan file**
+ Perintah: **cp asal file tujuan file**
 
-       Contoh: **cp adel.txt tugas_adel.txt**
+ Contoh: **cp adel.txt tugas_adel.txt**
 
-
+ ![](https://github.com/iniadelia/prakerin/blob/main/cp.png)
 
 16. mv command 
 
