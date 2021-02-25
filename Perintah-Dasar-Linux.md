@@ -208,7 +208,8 @@ Tekan Q untuk end
  Perintah **history** digunakan untuk melihat riwayat perintah yang sudah pernah di gunakan sebelumnya.
 
  Perintah: **history**
-
+ 
+ ![](https://github.com/iniadelia/prakerin/blob/main/history.png)
 
 24.** lspci command**
 
