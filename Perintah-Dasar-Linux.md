@@ -158,11 +158,11 @@ Menampilkan tampilan seperti gambar di bawah
 
  Contoh: **echo hai, apa kabar? >> adel.txt**
 
-
+ ![](https://github.com/iniadelia/prakerin/blob/main/echo.png)
 
 18. **less command**
 
- Perintah less di gunakan untuk menampilkan konten file atau output dari suatu file atau folder.
+ Perintah **less** di gunakan untuk menampilkan konten file atau output dari suatu file atau folder.
 
  Perintah: **less namafile**
 
