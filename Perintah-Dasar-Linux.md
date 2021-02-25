@@ -382,6 +382,7 @@ Perintah tail digunakan untuk menampilkan sepuuluh baris terakhir dari suatu fil
 
 
     Contoh: tail /etc/network/interfaces
+ ![](https://github.com/iniadelia/prakerin/blob/main/tail.png)
 
 
 
