@@ -185,6 +185,8 @@ Tekan Q untuk end
  Perintah **df**  di gunakan untuk mendapatkan laporan tentang penggunaan disk space sistem.
  
  Perintah: **df -h**
+ 
+ ![](https://github.com/iniadelia/prakerin/blob/main/df%20-h.png)
 
 21. **du command**
 
