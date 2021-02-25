@@ -2,15 +2,17 @@
 
 Perintah **su** di gunakan untuk masuk ke super user / root dengan memasukkan password root nya.
  
- Perintah: **su **
+ Perintah: **su**
  
  ![](https://github.com/iniadelia/prakerin/blob/main/su.png)
     
-2.  id command
+2.  **id command**
 
-Perintah id di gunakan untuk melihat identitas diri(nomor id dan group id).
+Perintah **id** di gunakan untuk melihat identitas diri(nomor id dan group id).
 
-    Perintah: id
+ Perintah: **id**
+
+ ![](https://github.com/iniadelia/prakerin/blob/main/id.png)
 
 
 
