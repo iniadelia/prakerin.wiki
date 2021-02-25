@@ -1,8 +1,11 @@
-1.  su command
+1.  **su command**
 
-Perintah su di gunakan untuk masuk ke super user / root dengan memasukkan password root nya.
+Perintah **su** di gunakan untuk masuk ke super user / root dengan memasukkan password root nya.
 
-    Perintah: su    
+    Perintah: **su **
+    
+    
+ 
 
 
 
