@@ -328,6 +328,7 @@ Perintah apt-get remove digunakan untuk menghapus installasi paket.
 Perintah ps ax digunakan untuk menampilkan insformasi proses yang sedang berjalan.
 
     Perintah: ps ax
+![](https://github.com/iniadelia/prakerin/blob/main/ps%20ax.png)
 
 
 37. man command
