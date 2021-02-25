@@ -356,7 +356,7 @@ Perintah unzip digunakan untuk meng-ekstrak file zip ke arsip zip.
     Perintah: unzip -e namafile
 
     Contoh: unzip -e comandline.zip
-
+ ![](https://github.com/iniadelia/prakerin/blob/main/unzip.png)
 
 40. tar command
 
