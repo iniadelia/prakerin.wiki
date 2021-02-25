@@ -193,19 +193,21 @@ Tekan Q untuk end
  Perintah **du **digunakan untuk mengecek seberapa banyak space yang digunakan oleh suatu file atau direktori.
  
  Perintah: **du**
+ ![](https://github.com/iniadelia/prakerin/blob/main/du.png)
 
-22. clear command
-Perintah clear digunakan untuk membersihkan layar.
+22. **clear command**
 
-    Perintah: clear
+ Perintah **clear** digunakan untuk membersihkan layar.
+
+ Perintah: **clear**
 
 
 
-23. history command
+23. **history command**
 
-Perintah history digunakan untuk melihat riwayat perintah yang sudah pernah di gunakan sebelumnya.
+ Perintah **history** digunakan untuk melihat riwayat perintah yang sudah pernah di gunakan sebelumnya.
 
-    Perintah: history
+ Perintah: **history**
 
 
 24. lspci command
