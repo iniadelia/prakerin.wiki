@@ -169,6 +169,7 @@ Menampilkan tampilan seperti gambar di bawah
  Contoh: **less laporan_adel.txt**
 
 Tekan Q untuk end
+ 
  ![](https://github.com/iniadelia/prakerin/blob/main/less.png)
 
 19. **cat command** 
@@ -176,7 +177,8 @@ Tekan Q untuk end
  Perintah **cat** di gunakan untuk menampilkan isi file.
        
  Perintah: **cat /etc/group**
-
+ 
+ ![](https://github.com/iniadelia/prakerin/blob/main/catetc.png1.png.png)
 
 20.  **df command**
 
