@@ -84,43 +84,43 @@ Perintah **mkdir** di gunakan untuk membuat folder.
 
  ![](https://github.com/iniadelia/prakerin/blob/main/pwd.png)
 
-11. ifconfig command
+11. **ifconfig command**
 
-Perintah ifconfig di gunakan untuk melihat IP yang sedang terkoneksi dan network device apa saja yang tersedia.
+ Perintah **ifconfig** di gunakan untuk melihat IP yang sedang terkoneksi dan network device apa saja yang tersedia.       
 
-       Perintah: ifconfig
+ Perintah: **ifconfig**
+ 
+ ![](https://github.com/iniadelia/prakerin/blob/main/ifconfig.png)
 
+Atau bisa juga menggunakan perintah **ip a** untuk mengetahui IP network yang sedang terkoneksi.\
 
-
-Atau bisa juga menggunakan perintah ip a untuk mengetahui IP network yang sedang terkoneksi.\
-
-    Perintah: ip a
-
-
-12. ls command
-
-Perintah ls di gunakan untuk menampilkan isi dari direktori yang di gunakan saat ini.
-
-       Perintah: ls
+    Perintah: **ip a**
 
 
+12. **ls command**
 
-13. touch command
+Perintah **ls** di gunakan untuk menampilkan isi dari direktori yang di gunakan saat ini.
 
-Perintah touch di gunakan untuk membuat file baru.
-
-       Perintah: touch namafile
-
-       Contoh: touch laporan_adel.txt
+       Perintah: **ls**
 
 
-14. nano command
 
-Perintah nano di gunakan untuk membuka dan mengedit isi dari sebuah file.
+13. **touch command**
 
-       Perintah: nano namafile
+Perintah **touch** di gunakan untuk membuat file baru.
 
-       Contoh: nano laporan_adel.txt
+       Perintah: **touch namafile**
+
+       Contoh: **touch laporan_adel.txt**
+
+
+14. **nano command**
+
+Perintah **nano** di gunakan untuk membuka dan mengedit isi dari sebuah file.
+
+       Perintah: **nano namafile**
+
+       Contoh: **nano laporan_adel.txt**
 
 
 
@@ -128,13 +128,13 @@ Menampilkan tampilan seperti gambar di bawah
 
 
 
-15. cp command
+15. **cp command**
 
-Perintah cp di gunakan untuk meng-copy atau menyalin file tau folder.
+Perintah **cp** di gunakan untuk meng-copy atau menyalin file tau folder.
 
-       Perintah: cp asal file tujuan file
+       Perintah: **cp asal file tujuan file**
 
-       Contoh:  cp adel.txt tugas_adel.txt
+       Contoh: **cp adel.txt tugas_adel.txt**
 
 
 
