@@ -410,5 +410,6 @@ Perintah reboot digunakan untuk memulai ulang.
 
     Perintah: reboot
 
+![](https://github.com/iniadelia/prakerin/blob/main/reboot.png)
 
 
