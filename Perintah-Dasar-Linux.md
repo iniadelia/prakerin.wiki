@@ -148,25 +148,25 @@ Menampilkan tampilan seperti gambar di bawah
 
  Contoh: **mv adel.txt /home/adel**
 
+ ![](https://github.com/iniadelia/prakerin/blob/main/mv.png)
+
+17. **echo command** 
+
+ Perintah **echo** di gunakan untuk menambahkan beberapa data ke dalam sebuah file.
+
+ Perintah: **echo teks >> file yang di tuju**
+
+ Contoh: **echo hai, apa kabar? >> adel.txt**
 
 
-17. echo command 
 
-Perintah echo di gunakan untuk menambahkan beberapa data ke dalam sebuah file.
+18. **less command**
 
-       Perintah: echo teks >> file yang di tuju
+ Perintah less di gunakan untuk menampilkan konten file atau output dari suatu file atau folder.
 
-       Contoh: echo hai, apa kabar? >> adel.txt
+ Perintah: **less namafile**
 
-
-
-18. less command
-
-Perintah less di gunakan untuk menampilkan konten file atau output dari suatu file atau folder.
-
-       Perintah: less namafile
-
-       Contoh: less laporan_adel.txt
+ Contoh: **less laporan_adel.txt**
 
 Tekan Q untuk end
 
