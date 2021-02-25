@@ -113,15 +113,16 @@ Atau bisa juga menggunakan perintah **ip a** untuk mengetahui IP network yang se
  Perintah: **touch namafile**
 
  Contoh: **touch laporan_adel.txt**
-
+ 
+ ![](https://github.com/iniadelia/prakerin/blob/main/touch.png)
 
 14. **nano command**
 
-Perintah **nano** di gunakan untuk membuka dan mengedit isi dari sebuah file.
+ Perintah **nano** di gunakan untuk membuka dan mengedit isi dari sebuah file.
 
-       Perintah: **nano namafile**
+ Perintah: **nano namafile**
 
-       Contoh: **nano laporan_adel.txt**
+ Contoh: **nano laporan_adel.txt**
 
 
 
