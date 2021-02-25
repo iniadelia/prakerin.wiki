@@ -38,7 +38,7 @@
  
  ![](https://github.com/iniadelia/prakerin/blob/main/w.png)
 
-6. **who command **
+6. **who command**
 
  Perintah **who** di gunakan untuk menampilkan siapa saja yang sedang login atau menampilkan user yang saat ini sedang di pakai.
    
@@ -48,13 +48,13 @@
 
 7. **cd command**
 
-Perintah cd di gunakan untuk masuk ke direktori  atau folder yang di inginkan.
+ Perintah **cd** di gunakan untuk masuk ke direktori  atau folder yang di inginkan.
 
-    Perintah: cd namafolder
+ Perintah: **cd namafolder**
 
-    Contoh: cd PRAKERIN1 
+ Contoh: **cd PRAKERIN1** 
 
-
+ ![](https://github.com/iniadelia/prakerin/blob/main/cd.png)
 
 8. mkdir command 
 
