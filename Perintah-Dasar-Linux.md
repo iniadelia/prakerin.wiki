@@ -302,7 +302,7 @@ Perintah apt search digunakan untuk mencari paket yang cocok dalam daftar paket 
 
     Contoh: apt search zip
 
-
+![](https://github.com/iniadelia/prakerin/blob/main/apt%20search%20zip.png)
 
 34. apt-get install command
 Perintah apt-get install digunakan untuk menginstall paket.
