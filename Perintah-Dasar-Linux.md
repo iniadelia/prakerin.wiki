@@ -346,7 +346,7 @@ Perintah zip digunakan untuk meng-compress file ke arsip zip.
 
     Contoh: zip -r comandline.zip comandline
 
-
+ ![](https://github.com/iniadelia/prakerin/blob/main/zip.png)
 
 39. unzip command
 
