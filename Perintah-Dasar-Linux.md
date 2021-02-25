@@ -17,11 +17,11 @@ Perintah **id** di gunakan untuk melihat identitas diri(nomor id dan group id).
 
 
 
-3. hostname command 
+3. **hostname command **
 
-Perintah hostname di gunakan untuk menampilkan nama host/network.
+Perintah **hostname** di gunakan untuk menampilkan nama host/network.
 
-     Perintah: hostname
+     Perintah: **hostname**
 
 
 
@@ -31,13 +31,13 @@ Perintah uname di gunakan untuk menampilkan informasi sistem operasi.
 
     Perintah: uname
 
-
-
 5. w command
 
 Perintah w di gunakan untuk menampilkan informasi tentang user yang saat ini masuk dan apa saja yang di lakukan setiap user.
 
-    Perintah: w
+ Perintah: w
+ 
+ ![](https://github.com/iniadelia/prakerin/blob/main/w.png)
 
 
 
