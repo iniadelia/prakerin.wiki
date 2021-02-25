@@ -66,7 +66,7 @@
  
 ![](https://github.com/iniadelia/prakerin/blob/main/mkdir.png)
 
-**9. rm command **
+**9. rm command**
 
  Perintah **rmdir** di gunakan untuk menghapus folder yang telah di buat.
 
@@ -140,7 +140,7 @@ Menampilkan tampilan seperti gambar di bawah
 
  ![](https://github.com/iniadelia/prakerin/blob/main/cp.png)
 
-**16. mv command **
+**16. mv command**
 
  Perintah **mv** di gunakan untuk memindahkan file.
 
@@ -190,7 +190,7 @@ Tekan Q untuk end
 
 **21. du command**
 
- Perintah **du **digunakan untuk mengecek seberapa banyak space yang digunakan oleh suatu file atau direktori.
+ Perintah **du** digunakan untuk mengecek seberapa banyak space yang digunakan oleh suatu file atau direktori.
  
  Perintah: **du**
  
@@ -240,7 +240,7 @@ Tekan Q untuk end
 
 **27. groupadd command**
 
- Perintah **groupadd **digunakan untuk menambahkan grup baru.
+ Perintah **groupadd** digunakan untuk menambahkan grup baru.
 
  Perintah: **groupadd namagrup**
 
@@ -278,141 +278,143 @@ Tekan Q untuk end
  
  ![](https://github.com/iniadelia/prakerin/blob/main/chnod.png)
 
-31. chown command
-Perintah chown digunakan untuk mengubah kepemilikan pada suatu file atau folder kepada user tertentu.
+**31. chown command**
 
-    Perintah: chwon -R user:group namafile
+ Perintah **chown** digunakan untuk mengubah kepemilikan pada suatu file atau folder kepada user tertentu.
 
-    Contoh:  chown -R adel:prakerin1 laporan_adel.txt
+ Perintah: **chwon -R user:group namafile**
+
+ Contoh: **chown -R adel:prakerin1 laporan_adel.txt**
+
 ![](https://github.com/iniadelia/prakerin/blob/main/chwon.png)
 
-32. apt-get update command
+**32. apt-get update command**
 
- Perintah apt-get update digunakan untuk memperbarui indeks paket.
+ Perintah **apt-get update** digunakan untuk memperbarui indeks paket.
 
-    Perintah: apt-get update
+ Perintah: **apt-get update**
+![](https://github.com/iniadelia/prakerin/blob/main/apt-get%20update.png)
+
 ![](https://github.com/iniadelia/prakerin/blob/main/update.png)
 
+**33. apt search command**
 
-33. apt search command
+ Perintah **apt search **digunakan untuk mencari paket yang cocok dalam daftar paket yang tersedia.
 
-Perintah apt search digunakan untuk mencari paket yang cocok dalam daftar paket yang tersedia.
+ Perintah: **apt search **
 
-    Perintah: apt search 
+ Contoh: **apt search zip**
 
-    Contoh: apt search zip
+ ![](https://github.com/iniadelia/prakerin/blob/main/apt%20search%20zip.png)
 
-![](https://github.com/iniadelia/prakerin/blob/main/apt%20search%20zip.png)
+**34. apt-get install command**
 
-34. apt-get install command
-Perintah apt-get install digunakan untuk menginstall paket.
+ Perintah **apt-get install** digunakan untuk menginstall paket.
 
+ Perintah: **apt-get install**
 
-    Perintah: apt-get install 
+ Contoh: ** apt-get install zip**
 
-    Contoh: apt-get install zip
-![](https://github.com/iniadelia/prakerin/blob/main/apt-get%20install%20zip.png)
+ ![](https://github.com/iniadelia/prakerin/blob/main/apt-get%20install%20zip.png)
 
-35. apt-get remove command
+**35. apt-get remove command**
 
-Perintah apt-get remove digunakan untuk menghapus installasi paket.
+ Perintah **apt-get remove** digunakan untuk menghapus installasi paket.
 
+ Perintah: **apt-get remove** 
 
-    Perintah: apt-get remove 
-
-    Contoh: apt-get remove zip
+ Contoh: **apt-get remove zip**
 
 ![](https://github.com/iniadelia/prakerin/blob/main/apt-get%20remove%20zip.png)
-36. ps ax command
 
-Perintah ps ax digunakan untuk menampilkan insformasi proses yang sedang berjalan.
+**36. ps ax command**
 
-    Perintah: ps ax
-![](https://github.com/iniadelia/prakerin/blob/main/ps%20ax.png)
+ Perintah **ps ax** digunakan untuk menampilkan insformasi proses yang sedang berjalan.
 
+ Perintah: **ps ax**
 
-37. man command
+ ![](https://github.com/iniadelia/prakerin/blob/main/ps%20ax.png)
 
-Perintah man digunakan untuk mencari intruksi manual dari perintah yang di cari.
+**37. man command**
 
-    Perintah: man
-![](https://github.com/iniadelia/prakerin/blob/main/man.png)
+ Perintah **man** digunakan untuk mencari intruksi manual dari perintah yang di cari.
 
+ Perintah: **man**
 
+ ![](https://github.com/iniadelia/prakerin/blob/main/man.png)
 
-38. zip command
+**38. zip command**
 
-Perintah zip digunakan untuk meng-compress file ke arsip zip.
+ Perintah **zip **digunakan untuk meng-compress file ke arsip zip.
 
+ Perintah: **zip -r namafile folder**
 
-    Perintah: zip -r namafile folder
-
-    Contoh: zip -r comandline.zip comandline
+ Contoh: **zip -r comandline.zip comandline**
 
  ![](https://github.com/iniadelia/prakerin/blob/main/zip.png)
 
-39. unzip command
+**39. unzip command**
 
-Perintah unzip digunakan untuk meng-ekstrak file zip ke arsip zip.
+ Perintah **unzip** digunakan untuk meng-ekstrak file zip ke arsip zip.
 
+ Perintah: **unzip -e namafile**
 
-    Perintah: unzip -e namafile
+ Contoh: **unzip -e comandline.zip**
 
-    Contoh: unzip -e comandline.zip
  ![](https://github.com/iniadelia/prakerin/blob/main/unzip.png)
 
-40. tar command
+**40. tar command**
 
-Perintah tar digunakan untuk mengompress serangkaian file dan folder.
+ Perintah **tar** digunakan untuk mengompress serangkaian file dan folder.
 
+ Contoh: **tar -czf comandline.tar.gz comandline**
 
-      Contoh: tar -czf comandline.tar.gz comandline
-![](https://github.com/iniadelia/prakerin/blob/main/tar.png)
+ ![](https://github.com/iniadelia/prakerin/blob/main/tar.png)
 
+**41. gzip command**
+ 
+ Perintah **gzip** digunakan untuk mengarsip dan mengkompres file apapun ke dalam format .gz.
 
-41. gzip command
-Perintah gzip digunakan untuk mengarsip dan mengkompres file apapun ke dalam format .gz.
+ Perintah: **gzip namafile**
 
+ Contoh: **gzip  comandline.zip**
 
-    Perintah: gzip namafile
+ ![](https://github.com/iniadelia/prakerin/blob/main/gzip.png)
 
-    Contoh: gzip  comandline.zip
+**42.  tail command**
 
-![](https://github.com/iniadelia/prakerin/blob/main/gzip.png)
+ Perintah **tail** digunakan untuk menampilkan sepuuluh baris terakhir dari suatu file.
 
-42.  tail command
-Perintah tail digunakan untuk menampilkan sepuuluh baris terakhir dari suatu file.
+ Contoh: **tail /etc/network/interfaces**
+ 
+![](https://github.com/iniadelia/prakerin/blob/main/tail.png)
 
+**43.  wget command**
 
-    Contoh: tail /etc/network/interfaces
- ![](https://github.com/iniadelia/prakerin/blob/main/tail.png)
+ Perintah **wget** digunakan untuk mengundul file dari berbagai web server yang ada di internet. 
 
+ Perintah: **wget -c fileyangdiunduh**
 
+ Contoh: **wget -c http://kambing.ui.ac.id/iso/debian/9.5.0/i386/iso-dvd/**
 
-43.  wget command
-Perintah wget digunakan untuk mengundul file dari berbagai web server yang ada di internet. 
+ ![](https://github.com/iniadelia/prakerin/blob/main/wget.png)
 
+**44.  find command**
 
-    Perintah: wget -c fileyangdiunduh
+ Perintah **find** di gunakan untuk mencari  file dan direktori.
 
-    Contoh: wget -c http://kambing.ui.ac.id/iso/debian/9.5.0/i386/iso-dvd/
+ Perintah: **find -name namafile**
 
-![](https://github.com/iniadelia/prakerin/blob/main/wget.png)
+ Contoh: **find -name laporan_adel.txt **
 
-44.  find command
-Perintah find di gunakan untuk mencari  file dan direktori.
-      Perintah: find -name namafile
+ ![](https://github.com/iniadelia/prakerin/blob/main/find.png)
 
-      Contoh: find -name laporan_adel.txt 
-![](https://github.com/iniadelia/prakerin/blob/main/find.png)
+**45. reboot command**
 
+ Perintah **reboot** digunakan untuk memulai ulang.
 
-45. reboot command
-Perintah reboot digunakan untuk memulai ulang.
+ Perintah: **reboot**
 
-
-    Perintah: reboot
-
-![](https://github.com/iniadelia/prakerin/blob/main/reboot.png)
+ ![](https://github.com/iniadelia/prakerin/blob/main/reboot.png)
 
 
