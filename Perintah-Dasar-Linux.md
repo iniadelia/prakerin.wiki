@@ -68,11 +68,13 @@ Perintah **mkdir** di gunakan untuk membuat folder.
 
 9. **rm command** 
 
-Perintah **rmdir** di gunakan untuk menghapus folder yang telah di buat.
+ Perintah **rmdir** di gunakan untuk menghapus folder yang telah di buat.
 
-    Perintah: **rmdir namafolder**
+ Perintah: **rmdir namafolder**
 
-    Contoh: **rmdir adel**
+ Contoh: **rmdir adel**
+
+ ![](https://github.com/iniadelia/prakerin/blob/main/rmdir.png)
 
 10. **pwd command** 
 
@@ -81,8 +83,6 @@ Perintah **rmdir** di gunakan untuk menghapus folder yang telah di buat.
  Perintah: **pwd**
 
  ![](https://github.com/iniadelia/prakerin/blob/main/pwd.png)
-
-
 
 11. ifconfig command
 
