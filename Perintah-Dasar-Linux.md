@@ -1,10 +1,10 @@
 1.  **su command**
 
 Perintah **su** di gunakan untuk masuk ke super user / root dengan memasukkan password root nya.
-
-    Perintah: **su **
-    
-![](https://github.com/iniadelia/prakerin/blob/main/su.png)
+ 
+ Perintah: **su **
+ 
+ ![](https://github.com/iniadelia/prakerin/blob/main/su.png)
     
 2.  id command
 
@@ -44,6 +44,7 @@ Perintah w di gunakan untuk menampilkan informasi tentang user yang saat ini mas
 Perintah who  di gunakan untuk menampilkan siapa saja yang sedang login atau menampilkan user yang saat ini sedang di pakai.
 
     Perintah: who
+![](https://github.com/iniadelia/prakerin/blob/main/who.png)
 
 
 
