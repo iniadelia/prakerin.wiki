@@ -189,8 +189,6 @@ Kita coba untuk mengetik kalimat apa saja, setelah tekan **Ctrl + O --> Ctrl + X
         
    Contoh : **cat linux.txt**
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/12.png)
-
 Jika tampilan seperti dibawah ini maka permission 543/ permissionnya -r -xr---wx yang mengartikan:
 
    -User / pemilik hanya dapat membaca.
@@ -199,4 +197,6 @@ Jika tampilan seperti dibawah ini maka permission 543/ permissionnya -r -xr---wx
 
    -Other tidak dapat membaca, hanya dapat menulis dan dapat mengeksekusi.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/13.png)
+    ![](![](https://github.com/iniadelia/prakerin/blob/main/12.png))
+
+   
