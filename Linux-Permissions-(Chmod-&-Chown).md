@@ -1,6 +1,6 @@
 **Linux** adalah sistem operasi yang sudah tidak asing lagi sekarang ini. Sistem operasi ini kebanyakan menggunakan teks perintah untuk melakukan instalasi, memindahkan dan menyalin file, atau mengoperasikannya. Ada banyak Perintah Linux tetapi ada dua perintah yang sering dipakai penting untuk diketahui yaitu CHMOD dan CHOWN.
 
-CHMOD dan CHOWN ini banyak digunakan untuk mengatur hak akses dan kepemilikan file dan folder di dalam Linux. Sekilas, dua perintah itu mempunya fungsi yang sama, padahal tidak. 
+**CHMOD** dan **CHOWN** ini banyak digunakan untuk mengatur hak akses dan kepemilikan file dan folder di dalam Linux. Sekilas, dua perintah itu mempunya fungsi yang sama, padahal tidak. 
 
 Didalam Linux kita akan menemukan 3 jenis atau kelas berbeda, yaitu:
 
@@ -10,51 +10,48 @@ Didalam Linux kita akan menemukan 3 jenis atau kelas berbeda, yaitu:
 
 **Others** : Semua pengguna lainnya dalam sistem yang bukan owner atau member dari sebuah group.
 
-
 **A. CHMOD**
 
 **Chmod**merupakan perintah di Linux yang namanya berasal dari kata change mode (ubah mode). Perintah ini digunakan untuk mengubah mode dari file atau folder.
 
 Ada tiga jenis hak akses yang biasanya dipakai chmod beserta simbolnya, yaitu:
 
-**Read**= **r**= memberikan kepada group / user untuk hanya sekedar membaca / melihat.
-
-**Write**= **w** = memberikan kepada group / user untuk bisa menulis file tersebut.
-
-**Executable** = **x** = memberikan kepada group / user untuk bisa mengeksekusi file tersebut.
+* **Read**= **r**= memberikan kepada group / user untuk hanya sekedar membaca / melihat.
+* **Write**= **w** = memberikan kepada group / user untuk bisa menulis file tersebut.
+* **Executable** = **x** = memberikan kepada group / user untuk bisa mengeksekusi file tersebut.
 
 Umumnya ketmenggunakan perintah chmod menggunakan angka untuk mendeklarasikan tipe hak akses yang diinginkan.
 
-Numerik          Karakter            Penjelasan
+Numerik               Karakter            Penjelasan
 
 
-0                           ---                No permission
+0                        ---              No permission
 
 
-1                           -                         Execute
+1                         -                  Execute
 
 
-2                         -w-                         Write
+2                         -w-                 Write
 
 
-3                         -wx                Write and Execute
+3                         -wx            Write and Execute
 
 
-4                           r-                        Read
+4                          r-                  Read
 
 
-5                           r-x                Read and Execute
+5                          r-x             Read and Execute
 
 
-6                           rw-               Read and Write
+6                          rw-              Read and Write
 
 
-7                          rwx           Read, Write, and Execute
+7                          rwx          Read, Write, and Execute
 
 
 Atau 7 berasal dari 1+2+4 yang artinya 1 (execute), 2 (write), 4 (read) jadi 7 menjadi (execute, write, dan read).
 
-Contoh:
+**Contoh:**
 
 1. Pertama kalian bisa login dulu pada debian yang sebelumnya sudah kalian install, Kemudian kalian masuk ke direktori atau foder yang telah kalian buat sebelumnya.
         
@@ -153,9 +150,9 @@ Jika tampilan seperti dibawah ini maka permission 755 / -rwxr-xr-x menandakan ba
 
 Kemudian ketik perintah chown
         
-   Perintah: **chown -R user:group namafile.txt**
+  Perintah: **chown -R user:group namafile.txt**
    
-   Contoh: **chown -R laura:prakerin1  linux.txt**
+  Contoh: **chown -R laura:prakerin1  linux.txt**
 
 Lakukan pengecekkan dengan perintah **ls -lah** dan dapat dilihat bahwa disitu tertulis permissionnya -r -xr---wx yang mengartikan:
 
@@ -197,6 +194,6 @@ Jika tampilan seperti dibawah ini maka permission 543/ permissionnya -r -xr---wx
 
    -Other tidak dapat membaca, hanya dapat menulis dan dapat mengeksekusi.
 
-    ![](![](https://github.com/iniadelia/prakerin/blob/main/12.png))
+ ![](https://github.com/iniadelia/prakerin/blob/main/12.png)
 
    
