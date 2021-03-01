@@ -14,6 +14,7 @@ Didalam Linux kita akan menemukan 3 jenis atau kelas berbeda, yaitu:
    **Others** : Semua pengguna lainnya dalam sistem yang bukan owner atau member dari sebuah group
 
 Perintah yang bisa dilakukan di dalam Linux adalah:
+
    **Read** = **r** = memberikan kepada group / user untuk hanya sekedar membaca / melihat.
 
    **Write** = **w** = memberikan kepada group / user untuk bisa menulis file tersebut.
@@ -45,68 +46,84 @@ Didalam chmod yang berbasis linux chmode nya harus berupa angka – angka, dan s
 
     contoh: **useradd adel**
 
-    ![](https://github.com/iniadelia/prakerin/blob/main/A.png)
+![](https://github.com/iniadelia/prakerin/blob/main/A.png)
 
 2. Kemudian kita buat group baru dengan menggunakan perintah **groupadd**
 
     contoh: **groupadd prakerin1**
 
-    ![](https://github.com/iniadelia/prakerin/blob/main/2.png)
+![](https://github.com/iniadelia/prakerin/blob/main/2.png)
 
 3. Setelah itu kita buat folder baru dengan menggunakan perintah **mkdir namafolder**
 
     contoh: **mkdir PRAKERIN1**
 
-    ![](https://github.com/iniadelia/prakerin/blob/main/3.png)
+![](https://github.com/iniadelia/prakerin/blob/main/3.png)
 
 4. Jika sudah lalu kita daftarkan folder tersebut sebagai home direktori dari user yang telah di buat dengan menggunakan perintah **usermod -a namauser -d namafolder -G namagroup**
 
     contoh: **usermod -a adel -d PRAKERIN1 -G prakerin1**
   
-    ![](https://github.com/iniadelia/prakerin/blob/main/4.png)
+![](https://github.com/iniadelia/prakerin/blob/main/4.png)
 
 5. Langkah selanjutnya kita bisa lihat daftar user dan group dengan menggunakan perintah **cat /etc/apt/group**
 
-    ![](https://github.com/iniadelia/prakerin/blob/main/5.png)
+![](https://github.com/iniadelia/prakerin/blob/main/5.png)
 
 Dan akan menampilkan tampilan seperti berikut
 
-    ![](https://github.com/iniadelia/prakerin/blob/main/6.png)
+![](https://github.com/iniadelia/prakerin/blob/main/6.png)
 
 6. Kemudian untuk membuat file di dalam folder dengan cara kalian masuk terlebih dahulu ke folder yang tadi kita buat dengan menggunakan perintah **cd namafolder**
 
     contoh: **cd PRAKERIN1**
 
-kemudian kalian masukkan perintah **touch namafile.txt** untuk membuat file. dan kalian bia membuat nya sesuai yang kalian inginkan.
+kemudian kalian masukkan perintah **touch namafile.txt** untuk membuat file dan kalian bia membuat nya sesuai yang kalian inginkan.
 
-    contoh: **touch laporan_adel.txt**
+  contoh: **touch laporan_adel.txt**
 
 dan apabila kalian ingin mengecek file yang telah kalian buat kalian bisa mengunakan perintah **ls**
 
 Atau bisa juga dengan menggunakan perintah **ls-lah** perintah ini bisa kalian gunakan apabila kalian ingin mengeceknya lebih detail.
 
-     ![](https://github.com/iniadelia/prakerin/blob/main/7.png) 
+![](https://github.com/iniadelia/prakerin/blob/main/7.png) 
 
-7. Kemudian kita ubah Permission file sebelumnya dengan menggunakan perintah chmod g+w filename
-contoh:  chmod g+w laporan_adel.txt
-              chmod g-w laporan_rara.txt
-Kemudian masukkan perintah ls -lah untuk menampilkan hasil secara detail
+7. Kemudian kita ubah Permission file sebelumnya dengan menggunakan perintah **chmod g+w filename**
+
+     contoh:  **chmod g+w laporan_adel.txt**
+              **chmod g-w laporan_rara.txt**
+
+Kemudian masukkan perintah **ls -lah** untuk menampilkan hasil secara detail.
+
+![](https://github.com/iniadelia/prakerin/blob/main/24.png)
 
 8.  Kemudian kita ubah kepemilikan File/Folder ke user lain dengan menggunakan  perintah chown dan masukkan perintah ls untuk mengecek nya lebih detail.
-Perintah: chown -R user :group namafile
-Contoh: chown -R adel:prakerin1 laporan_adel.txt
+
+   Perintah: **chown -R user :group namafile**
+
+   Contoh: **chown -R adel:prakerin1 laporan_adel.txt**
+
 Dan bisa di lihat bahwa kepemilikan sudah berubah menjadi milik user adel.
 
-9. Kemudian kita lakukan pengujian dengan cara:
-Masukkan perintah su namauser
-Lalu perintah nano namafile
-Jika sudah klik press enter to continue
+![](https://github.com/iniadelia/prakerin/blob/main/chwon.png)
 
-Setelah itu akan menampilkan tampilan sebagai berikut, dan bisa di lihat  ada pemberitahuan bahwa laporan_adel bisa di tulis dan di simpan oleh user laura
+9. Kemudian kita lakukan pengujian dengan cara:
+
+   * Masukkan perintah **su namauser**
+   * Lalu perintah **nano namafile**
+   * Jika sudah klik press **enter to continue**
+
+![](https://github.com/iniadelia/prakerin/blob/main/27.png)
+
+Setelah itu akan menampilkan tampilan sebagai berikut, dan bisa di lihat  ada pemberitahuan bahwa laporan_adel bisa di tulis dan di simpan oleh user laura.
+![](https://github.com/iniadelia/prakerin/blob/main/27.png)
 
 11.  Disini saya ubah kepemilikan File/Folder ke user lain.
-Perintah: chown -R user :group namafile
-Contoh: chown -R rara:prakerin1 laporan_yurina.txt
+
+  Perintah: **chown -R user :group namafile**
+
+  Contoh: **chown -R rara:prakerin1 laporan_yurina.txt**
+
 Dan bisa di lihat bahwa kepemilikan sudah berubah menjadi milik user rara.
 
 11. Kemudian kita lakukan pengujian lagi dengan cara:
