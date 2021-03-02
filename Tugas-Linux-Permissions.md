@@ -58,13 +58,13 @@ Didalam chmod yang berbasis linux chmode nya harus berupa angka – angka, dan s
 
     contoh: **mkdir PRAKERIN1**
 
-![](https://github.com/iniadelia/prakerin/blob/main/3.png)
+![](https://github.com/iniadelia/prakerin/blob/main/b.png)
 
 4. Jika sudah lalu kita daftarkan folder tersebut sebagai home direktori dari user yang telah di buat dengan menggunakan perintah **usermod -a namauser -d namafolder -G namagroup**
 
     contoh: **usermod -a adel -d PRAKERIN1 -G prakerin1**
   
-![](https://github.com/iniadelia/prakerin/blob/main/4.png)
+![](https://github.com/iniadelia/prakerin/blob/main/c.png)
 
 5. Langkah selanjutnya kita bisa lihat daftar user dan group dengan menggunakan perintah **cat /etc/apt/group**
 
@@ -113,9 +113,10 @@ Dan bisa di lihat bahwa kepemilikan sudah berubah menjadi milik user adel.
    * Lalu perintah **nano namafile**
    * Jika sudah klik press **enter to continue**
 
-![](https://github.com/iniadelia/prakerin/blob/main/27.png)
+![](https://github.com/iniadelia/prakerin/blob/main/26.png)
 
 Setelah itu akan menampilkan tampilan sebagai berikut, dan bisa di lihat  ada pemberitahuan bahwa laporan_adel bisa di tulis dan di simpan oleh user laura.
+
 ![](https://github.com/iniadelia/prakerin/blob/main/27.png)
 
 11.  Disini saya ubah kepemilikan File/Folder ke user lain.
@@ -126,102 +127,181 @@ Setelah itu akan menampilkan tampilan sebagai berikut, dan bisa di lihat  ada pe
 
 Dan bisa di lihat bahwa kepemilikan sudah berubah menjadi milik user rara.
 
+![](https://github.com/iniadelia/prakerin/blob/main/61.png)
+
 11. Kemudian kita lakukan pengujian lagi dengan cara:
-Masukkan perintah su namauser
-Lalu perintah nano namafile
-Jika sudah klik press enter to continue
 
-Setelah itu akan menampilkan tampilan sebagai berikut, dan bisa di lihat  ada pemberitahuan bahwa 'file laporan_yurina.txt not unwritable'
+   * Masukkan perintah **su namauser**
+   * Lalu perintah **nano namafile**
+   * Jika sudah klik press **enter to continue**
 
-Dan saat ingin di simpan memunculkan pemberitahuan ' ERROR Writing laporan_yurina.txt' ini menandakan bahwa  user adel tidak bisa mengedit dan menulis laporan ini dan hanya bisa mengakses atau melihat. kecuali user root memberi akses kepada user adel untuk menulis.
+![](https://github.com/iniadelia/prakerin/blob/main/62.png)
+
+Setelah itu akan menampilkan tampilan sebagai berikut, dan bisa di lihat  ada pemberitahuan bahwa **'file laporan_yurina.txt not unwritable'**
+
+![](https://github.com/iniadelia/prakerin/blob/main/63.png)
+
+Dan saat ingin di simpan memunculkan pemberitahuan **'ERROR Writing laporan_yurina.txt'** ini menandakan bahwa  user adel tidak bisa mengedit dan menulis laporan ini dan hanya bisa mengakses atau melihat. kecuali user root memberi akses kepada user adel untuk menulis.
+
+![](https://github.com/iniadelia/prakerin/blob/main/64.png)
 
 
+**2. User, folder, group yang kedua:**
 
+1. Masukkan perintah **useradd namauser**
 
-2. User, folder, group yang kedua:
+    contoh: **useradd anggit**
 
-1. Masukkan perintah useradd namauser
-    contoh: useradd anggit
+![](https://github.com/iniadelia/prakerin/blob/main/g.png)
 
-2. Kemudian kita buat group baru dengan menggunakan perintah groupadd
-    contoh: groupadd prakerin2
+2. Kemudian kita buat group baru dengan menggunakan perintah **groupadd**
 
-3. Setelah itu kita buat folder baru dengan menggunakan perintah mkdir namafolder
-    contoh: mkdir PRAKERIN2
+    contoh: **groupadd prakerin2**
 
-4. Kemudian Masukkan perintah usermod -a namauser -d namafolder -G namagroup
-contoh: usermod -a anggit -d PRAKERIN1 -G prakerin2
+![](https://github.com/iniadelia/prakerin/blob/main/h.png)
 
-5. Langkah selanjutnya kita bisa lihat daftar user dan group dengan menggunakan perintah cat /etc/apt/group
+3. Setelah itu kita buat folder baru dengan menggunakan perintah **mkdir namafolder**
+
+    contoh: **mkdir PRAKERIN2**
+
+![](https://github.com/iniadelia/prakerin/blob/main/i.png)
+
+4. Kemudian Masukkan perintah **usermod -a namauser -d namafolder -G namagroup**
+
+contoh: **usermod -a anggit -d PRAKERIN1 -G prakerin2**
+
+![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_1.png)
+
+5. Langkah selanjutnya kita bisa lihat daftar user dan group dengan menggunakan perintah **cat /etc/apt/group**
+
+![](https://github.com/iniadelia/prakerin/blob/main/j.png)
 
 Dan akan menampilkan tampilan seperti berikut
 
-6. Kemudian Maasukan perintah cd namafolder
-    contoh: cd PRAKERIN2
-Dan masukkan perintah touch namafile.txt
-    contoh: touch laporan_anggit.txt 
-Kalian bisa mengunakan perintah ls Atau bisa juga dengan menggunakan perintah ls-lah perintah ini bisa kalian gunakan apabila kalian ingin mengeceknya lebih detail. 
+![](https://github.com/iniadelia/prakerin/blob/main/k.png)
 
-7. Kemudian kita ubah Permission file sebelumnya dengan menggunakan perintah chmod o+w filename
-contoh:  chmod o+w laporan_anggit.txt
-Kemudian masukkan perintah ls -lah untuk menampilkan hasil secara detail
+6. Kemudian Maasukan perintah **cd namafolder**
 
-8.  Kemudian kita ubah kepemilikan File/Folder ke user lain dengan menggunakan  perintah chown dan masukkan perintah ls untuk mengecek nya lebih detail.
-Perintah: chown -R user :group namafile
-Contoh: chown -R anggit:prakeri2 1 laporan_daffa.txt
+    contoh: **cd PRAKERIN2**
+
+Dan masukkan perintah **touch namafile.txt**
+
+ contoh: **touch laporan_anggit.txt** 
+
+Kalian bisa mengunakan perintah **ls** Atau bisa juga dengan menggunakan perintah **ls-lah** perintah ini bisa kalian gunakan apabila kalian ingin mengeceknya lebih detail. 
+
+![](https://github.com/iniadelia/prakerin/blob/main/l.png)
+
+7. Kemudian kita ubah Permission file sebelumnya dengan menggunakan perintah **chmod o+w filename**
+
+contoh:  **chmod o+w laporan_anggit.txt**
+
+Kemudian masukkan perintah **ls -lah** untuk menampilkan hasil secara detail
+
+![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_1.png)
+
+8.  Kemudian kita ubah kepemilikan File/Folder ke user lain dengan menggunakan  perintah chown dan masukkan perintah **ls** untuk mengecek nya lebih detail.
+
+Perintah: **chown -R user :group namafile**
+
+Contoh: **chown -R anggit:prakeri2 1 laporan_daffa.txt**
+
 Dan bisa di lihat bahwa kepemilikan sudah berubah menjadi milik user anggit.
 
+![](https://github.com/iniadelia/prakerin/blob/main/y.png)
+
 9. Kemudian kita lakukan pengujian dengan cara:
-Masukkan perintah su namauser
-Lalu perintah nano namafile
-Jika sudah klik press enter to continue
 
-Setelah itu akan menampilkan tampilan sebagai berikut, dan bisa di lihat  ada pemberitahuan bahwa 'file laporan_daffa.txt not unwritable'
+   * Masukkan perintah **su namauser**
+   * Lalu perintah **nano namafile**
+   * Jika sudah klik press **enter to continue**
+
+![](https://github.com/iniadelia/prakerin/blob/main/66.png)
+
+Setelah itu akan menampilkan tampilan sebagai berikut, dan bisa di lihat  ada pemberitahuan bahwa **'file laporan_daffa.txt not unwritable'**
+
+![](https://github.com/iniadelia/prakerin/blob/main/67.png)
+
+Dan saat ingin di simpan memunculkan pemberitahuan **'ERROR Writing laporan_daffa.txt'** ini menandakan bahwa  user fathan tidak bisa mengedit dan menulis laporan ini dan hanya bisa mengakses atau melihat. kecuali user root memberi akses kepada user fathan untuk menulis.
+
+![](https://github.com/iniadelia/prakerin/blob/main/68.png)
 
 
-Dan saat ingin di simpan memunculkan pemberitahuan ' ERROR Writing laporan_daffa.txt' ini menandakan bahwa  user fathan tidak bisa mengedit dan menulis laporan ini dan hanya bisa mengakses atau melihat. kecuali user root memberi akses kepada user fathan untuk menulis.
+**3. User, folder, group yang ketiga:**
 
+1. Masukkan perintah **useradd namauser**
 
-3. User, folder, group yang ketiga:
+    contoh: **useradd hezran**
 
-1. Masukkan perintah useradd namauser
-    contoh: useradd hezran
+![](https://github.com/iniadelia/prakerin/blob/main/m.png)
 
-2. Kemudian kita buat group baru dengan menggunakan perintah groupadd
-    contoh: groupadd prakerin3
+2. Kemudian kita buat group baru dengan menggunakan perintah **groupadd**
+    
+   contoh: **groupadd prakerin3**
 
-3. Setelah itu kita buat folder baru dengan menggunakan perintah mkdir namafolder
-    contoh: mkdir PRAKERIN3
+![](https://github.com/iniadelia/prakerin/blob/main/n.png)
 
-4. Kemudian Masukkan perintah usermod -a namauser -d namafolder -G namagroup
-contoh: usermod -a hezran -d PRAKERIN3 -G prakerin3
+3. Setelah itu kita buat folder baru dengan menggunakan perintah **mkdir namafolder**
 
-5. Langkah selanjutnya kita bisa lihat daftar user dan group dengan menggunakan perintah cat /etc/apt/group
+    contoh: **mkdir PRAKERIN3**
+
+![](https://github.com/iniadelia/prakerin/blob/main/o.png)
+
+4. Kemudian Masukkan perintah **usermod -a namauser -d namafolder -G namagroup**
+
+contoh: **usermod -a hezran -d PRAKERIN3 -G prakerin3**
+
+![](https://github.com/iniadelia/prakerin/blob/main/p.png)
+
+5. Langkah selanjutnya kita bisa lihat daftar user dan group dengan menggunakan perintah **cat /etc/apt/group**
+
+![](https://github.com/iniadelia/prakerin/blob/main/q.png)
 
 Dan akan menampilkan tampilan seperti berikut
 
-6. Kemudian Maasukan perintah cd namafolder
-    contoh: cd PRAKERIN3
-Dan masukkan perintah touch namafile.txt
-    contoh: touch laporan_hezran.txt 
-Kalian bisa mengunakan perintah ls Atau bisa juga dengan menggunakan perintah ls-lah perintah ini bisa kalian gunakan apabila kalian ingin mengeceknya lebih detail. 
+![](https://github.com/iniadelia/prakerin/blob/main/r.png)
 
-7. Kemudian kita ubah Permission file sebelumnya dengan menggunakan perintah chmod o-rwx filename
-contoh:  chmod o-rwx laporan_hezran.txt
-Kemudian masukkan perintah ls -lah untuk menampilkan hasil secara detail
+6. Kemudian Maasukan perintah **cd namafolder**
 
-Kemudian kita ubah kepemilikan File/Folder ke user lain dengan menggunakan  perintah chown dan masukkan perintah ls untuk mengecek nya lebih detail.
-Perintah: chown -R user :group namafile
-Contoh: chown -R hezran:prakerin3 1 laporan_usman.txt
+    contoh: **cd PRAKERIN3**
+
+Dan masukkan perintah **touch namafile.txt**
+
+ contoh: **touch laporan_hezran.txt** 
+
+Kalian bisa mengunakan perintah **ls** Atau bisa juga dengan menggunakan perintah **ls-lah** perintah ini bisa kalian gunakan apabila kalian ingin mengeceknya lebih detail. 
+
+![](https://github.com/iniadelia/prakerin/blob/main/s.png)
+
+7. Kemudian kita ubah Permission file sebelumnya dengan menggunakan perintah **chmod o-rwx filename**
+
+contoh:  **chmod o-rwx laporan_hezran.txt**
+
+Kemudian masukkan perintah **ls -lah** untuk menampilkan hasil secara detail
+
+![](https://github.com/iniadelia/prakerin/blob/main/z.png)
+
+Kemudian kita ubah kepemilikan File/Folder ke user lain dengan menggunakan  perintah chown dan masukkan perintah **ls** untuk mengecek nya lebih detail.
+
+Perintah: **chown -R user :group namafile**
+
+Contoh: **chown -R hezran:prakerin3 1 laporan_usman.txt**
+
 Dan bisa di lihat bahwa kepemilikan sudah berubah menjadi milik user hezran
 
+![](https://github.com/iniadelia/prakerin/blob/main/70.png)
+
 9. Kemudian kita lakukan pengujian dengan cara:
-Masukkan perintah su namauser
-Lalu perintah nano namafile
-Jika sudah klik press enter to continue
 
-Setelah itu akan menampilkan tampilan sebagai berikut, dan bisa di lihat  ada pemberitahuan bahwa 'file laporan_usman.txt not unwritable'
+   * Masukkan perintah **su namauser**
+   * Lalu perintah **nano namafile**
+   * Jika sudah klik **press enter to continue**
+![](https://github.com/iniadelia/prakerin/blob/main/71.png)
 
-Dan saat ingin di simpan memunculkan pemberitahuan ' ERROR Writing laporan_usman.txt' ini menandakan bahwa  user naufal tidak bisa mengedit dan menulis laporan ini dan hanya bisa mengakses atau melihat. kecuali user root memberi akses kepada user naufal untuk menulis.
+Setelah itu akan menampilkan tampilan sebagai berikut, dan bisa di lihat  ada pemberitahuan bahwa **'file laporan_usman.txt not unwritable'**
 
+![](https://github.com/iniadelia/prakerin/blob/main/72.png)
 
+Dan saat ingin di simpan memunculkan pemberitahuan **'ERROR Writing laporan_usman.txt'** ini menandakan bahwa  user naufal tidak bisa mengedit dan menulis laporan ini dan hanya bisa mengakses atau melihat. kecuali user root memberi akses kepada user naufal untuk menulis.
+
+![](https://github.com/iniadelia/prakerin/blob/main/73.png)
