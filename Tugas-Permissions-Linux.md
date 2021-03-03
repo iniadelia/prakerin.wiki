@@ -46,13 +46,11 @@ Didalam chmod yang berbasis linux chmode nya harus berupa angka – angka, dan s
 
     contoh: **useradd adel**
 
-![](https://github.com/iniadelia/prakerin/blob/main/A.png)
+  ![](https://github.com/iniadelia/prakerin/blob/main/A.png)
 
 2. Kemudian kita buat group baru dengan menggunakan perintah **groupadd**
 
-    contoh: **groupadd prakerin1**
-
-![](https://github.com/iniadelia/prakerin/blob/main/2.png)
+    ![](https://github.com/iniadelia/prakerin/blob/main/a%20(2).png)
 
 3. Setelah itu kita buat folder baru dengan menggunakan perintah **mkdir namafolder**
 
@@ -68,11 +66,11 @@ Didalam chmod yang berbasis linux chmode nya harus berupa angka – angka, dan s
 
 5. Langkah selanjutnya kita bisa lihat daftar user dan group dengan menggunakan perintah **cat /etc/apt/group**
 
-![](https://github.com/iniadelia/prakerin/blob/main/5.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d.png)
 
 Dan akan menampilkan tampilan seperti berikut
 
-![](https://github.com/iniadelia/prakerin/blob/main/6.png)
+![](https://github.com/iniadelia/prakerin/blob/main/e.png)
 
 6. Kemudian untuk membuat file di dalam folder dengan cara kalian masuk terlebih dahulu ke folder yang tadi kita buat dengan menggunakan perintah **cd namafolder**
 
@@ -86,11 +84,12 @@ dan apabila kalian ingin mengecek file yang telah kalian buat kalian bisa mengun
 
 Atau bisa juga dengan menggunakan perintah **ls-lah** perintah ini bisa kalian gunakan apabila kalian ingin mengeceknya lebih detail.
 
-![](https://github.com/iniadelia/prakerin/blob/main/7.png) 
+![](https://github.com/iniadelia/prakerin/blob/main/f.png) 
 
 7. Kemudian kita ubah Permission file sebelumnya dengan menggunakan perintah **chmod g+w filename**
 
      contoh:  **chmod g+w laporan_adel.txt**
+
               **chmod g-w laporan_rara.txt**
 
 Kemudian masukkan perintah **ls -lah** untuk menampilkan hasil secara detail.
@@ -198,7 +197,7 @@ contoh:  **chmod o+w laporan_anggit.txt**
 
 Kemudian masukkan perintah **ls -lah** untuk menampilkan hasil secara detail
 
-![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_1.png)
+![](https://github.com/iniadelia/prakerin/blob/main/t.png)
 
 8.  Kemudian kita ubah kepemilikan File/Folder ke user lain dengan menggunakan  perintah chown dan masukkan perintah **ls** untuk mengecek nya lebih detail.
 
