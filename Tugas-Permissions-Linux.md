@@ -88,9 +88,9 @@ Atau bisa juga dengan menggunakan perintah **ls-lah** perintah ini bisa kalian g
 
 7. Kemudian kita ubah Permission file sebelumnya dengan menggunakan perintah **chmod g+w filename**
 
-     contoh:  **chmod g+w laporan_adel.txt**
+ contoh:  **chmod g+w laporan_adel.txt**
 
-              **chmod g-w laporan_rara.txt**
+           **chmod g-w laporan_rara.txt**
 
 Kemudian masukkan perintah **ls -lah** untuk menampilkan hasil secara detail.
 
