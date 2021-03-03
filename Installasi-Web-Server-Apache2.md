@@ -10,7 +10,7 @@ Alat dan bahan:
 **Langkah-langkah installasi:**
 1. Pertama kalian buka Debian 9.5 yang sebelumnya sudah terinstall di VirtualBox. Kemudian kalian bisa login dengan Username dan Password, dan juga masukkan perintah **su** lalu masukkan password kembali.
 
-
+![](https://github.com/iniadelia/prakerin/blob/main/e1.png)
 
 2. setelah itu kalian buka Putty dan masukkan perintah **nano /etc/apt/sources.list**.
 
