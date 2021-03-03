@@ -18,7 +18,7 @@ Sebelum melakukan konfigrasi, Install WinSPC terlebih dahulu untuk melakukan pen
 
   ![](https://github.com/iniadelia/prakerin/blob/main/c3.png)
     
-  Kemudian update dengan **apt-get update**
+   Kemudian update dengan **apt-get update**
 
    ![](https://github.com/iniadelia/prakerin/blob/main/c4.png)
 
