@@ -22,55 +22,55 @@ Setelah mengetahui apa itu DHCP, DHCP Server , Client, Serta alat dan bahan yang
 
 1. Pertama Login menggunakan Username dan Password yang telah di buat.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/1.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d1.png)
     
 2. Kemudian masukan perintah **nano /etc/apt/sources.list**
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/2.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d2.png)
 
 3. Lalu masukan repository lokal kalian bisa menggunakan Repository [https://www.linuxsec.org/2019/01/repo-lokal-debian-stretch.html](disini)
     
-   ![](https://github.com/iniadelia/prakerin/blob/main/3.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d3.png)
 
 4. Kemudian masukkan Perintah **apt-get update** untuk mengupdate repository. Dan gunakan adapter Bridge yang terhubung Internet untuk update repository tersebut.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/4.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d4.png)
 
 5.  Install DHCP Server nya menggunakan perintah **apt-get install isc-dhcp-server**
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/4a.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d5.png)
 
 6. Setelah itu masukkan perintah nano /etc/network/interfaces
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/5.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d6.png)
 
 Dan ubah address, gateway, dan name server sesuai koneksi yang terkoneksi dalam jaringan. 
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/6.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d7.png)
 
 7. Kemudian masukkan perintah **nano /etc/hosts** untuk mengganti hostname lama dengan hostname yang baru.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/7.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d8.png)
 
 Disini kita ganti hostnamenya dan ganti IP Address yang sesuai pada PC/Laptop kalian.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/8.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d9.png)
 
 8.  Lalu masukkan Perintah  **nano /etc/resolv.conf**
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/9.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d10.png)
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/10.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d11.png)
 
 9.  Lalu masukkan perintah  **nano /etc/dhcp/dhcpd.conf** untuk pemberian alamat IP Address yang akan dibagikan kepada client.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/10a.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d12.png)
 
 hapus pagar pada tanda yang dimerahkan dan hilangkan pagar untuk mengaktifkannya
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/10c.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d14.png)
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/10d.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d15.png)
 
    * Cari **"A slightly different configuration for an internal subnet"** pada dhcpd.conf 
    * Lalu ubah subnet, range, option domain-name-server, option routers dan option broadcast-address. 
@@ -78,50 +78,50 @@ hapus pagar pada tanda yang dimerahkan dan hilangkan pagar untuk mengaktifkannya
 
 Disini saya menggunakan IP class c dengan prefix /24, berikut contohnya seperti gambar dibawah ini :
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/10b.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d13.png)
 
 10. Masukkan perintah **nano /etc/default/isc-dhcp-server** untuk memasukkan nama interface yang dijadikan sebagai dhcp server.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/10e.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d16.png)
 
 Lalu kita cari  **"interfacesv4"** ubah menjadi **"enp0s8"** Hilangkan tanda **“#”** pada awal baris tersebut. 
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/11.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d18.png)
 
 11. Kemudian masukkan perintah **nano /etc/sysctl.conf** 
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/10f.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d17.png)
 
 Dan hapus pagar pada bagian yang di beri warna merah.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/13.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d20.png)
    
 Lalu ubah route menjadi **1**
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/12.png)   
+![](https://github.com/iniadelia/prakerin/blob/main/d19.png)  
 
 12. Masukkan perintah **nano/etc/init.d/networking restart** untuk merestart konfigurasi dhcp server.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/14.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d21.png)
 
 13. Kemudian masukkan perintah **systemctl status isc-dhcp-server** maka jika berhasil hasilnya akan terlihat active berwarna hijau.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/15.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d22.png)
 
 14. Jika sudah lakukan pengujian dengan cara:
 
    * Setting adapter DHCP Client sebagai Internal network karena pada server yang menjadi jaringan DHCP adalah Internal network.
 
-     ![](https://github.com/iniadelia/prakerin/blob/main/18.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d23.png)
         
    * Jika sudah masuk DHCP Client, cek **pada Open network & Internet setting**.
 
-     ![](https://github.com/iniadelia/prakerin/blob/main/19.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d25.png)
             
    * Lalu klik kanan pada interfaces, dan klik Status. Jika sudah klik Details.
 
-     ![](https://github.com/iniadelia/prakerin/blob/main/19%20a.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d24.png)
                 
 Dan jika menampilkan tampilan di bawah ini, Konfigurasi DHCP telah berhasil.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/20.png)
+![](https://github.com/iniadelia/prakerin/blob/main/d26.png)
