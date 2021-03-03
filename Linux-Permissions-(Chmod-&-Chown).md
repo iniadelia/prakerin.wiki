@@ -53,21 +53,21 @@ Atau 7 berasal dari 1+2+4 yang artinya 1 (execute), 2 (write), 4 (read) jadi 7 m
 
 **Contoh:**
 
-1. Pertama kalian bisa login dulu pada debian yang sebelumnya sudah kalian install, Kemudian kalian masuk ke direktori atau foder yang telah kalian buat sebelumnya.
+1.Pertama kalian bisa login dulu pada debian yang sebelumnya sudah kalian install, Kemudian kalian masuk ke direktori atau foder yang telah kalian buat sebelumnya.
         
-   Perintah: **cd namafolder**
+Perintah: **cd namafolder**
   
-   Contoh: **cd linux**
+Contoh: **cd linux**
 
 Kemudian kalian kelikkan perintah **ls -lah** untuk melihat detail apa saja yang terdapat dalam folder tesebut.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/f1.png)
+![](https://github.com/iniadelia/prakerin/blob/main/f1.png)
 
 2. Kemudian selanjutnya kita masukkan peritah Chmod
 
-   Perintah: **chmod 755 namafile**
+Perintah: **chmod 755 namafile**
         
-   Contoh: **chmod 755 debian.txt**
+Contoh: **chmod 755 debian.txt**
 
 Dan masukkan perintah **ls -lah** untuk mengeceknya, bisa di lihat telah berubah.
 
@@ -75,9 +75,9 @@ Dan masukkan perintah **ls -lah** untuk mengeceknya, bisa di lihat telah berubah
 
 3. Oke jika masih bingung, kita beri conton lagi dengan mengubah permission linux menjadi 543.
     
-   Perintah: **chmod 543 namafile**
+Perintah: **chmod 543 namafile**
    
-   Contoh: **chmod 543 linux.txt**
+Contoh: **chmod 543 linux.txt**
 
 Dan tidak lupa masukkan perintah **ls -lah** untuk melihat atau mengecek perubahnnya.
 
@@ -92,15 +92,15 @@ Contoh:
 
 1. Pertama kita masuk ke Direktori atau folder yang telah kita buat sebelumnya.
         
-   Perintah: **cd namafolder**
+Perintah: **cd namafolder**
   
-   Contoh: **cd linux** 
+Contoh: **cd linux** 
 
 Kemudian masukkan perintah chown
         
-   Perintah: **chown -R user:group namafile.txt**
+Perintah: **chown -R user:group namafile.txt**
 
-   Contoh: **chown -R adel:prakerin1  debian.txt**
+Contoh: **chown -R adel:prakerin1  debian.txt**
 
 Masukkan perintah **ls -lah** untuk menegeceknya. dan bisa dilihat kepemiikan telah berubah.
 
@@ -128,9 +128,9 @@ Kita coba untuk menulis dan ada pemberitahuan **'Error Writing debian.txt:Permis
     
 4. Selanjutnya kita lihat apakah kalimat yang kita ketik tersebut muncul atau tidak dengan            
 
-   Perintah **cat namafile.txt**
+Perintah **cat namafile.txt**
 
-   Contoh : **cat debian.txt**
+Contoh : **cat debian.txt**
     
 Jika tampilan seperti dibawah ini maka permission 755 / -rwxr-xr-x menandakan bahwa:
 
@@ -144,15 +144,15 @@ Jika tampilan seperti dibawah ini maka permission 755 / -rwxr-xr-x menandakan ba
 
 5. Contoh lainnya sebagai berikut. kalian bisa masuk kedalam folder yang yang telah ada filenya yang sudah kalian buat terlebih dahuli. 
        
-   Perintah : **cd namafolder**  
+Perintah : **cd namafolder**  
     
-   Contoh : **cd linux**
+Contoh : **cd linux**
 
 Kemudian ketik perintah chown
         
-  Perintah: **chown -R user:group namafile.txt**
+Perintah: **chown -R user:group namafile.txt**
    
-  Contoh: **chown -R laura:prakerin1  linux.txt**
+Contoh: **chown -R laura:prakerin1  linux.txt**
 
 Lakukan pengecekkan dengan perintah **ls -lah** dan dapat dilihat bahwa disitu tertulis permissionnya -r -xr---wx yang mengartikan:
 
@@ -166,11 +166,11 @@ Lakukan pengecekkan dengan perintah **ls -lah** dan dapat dilihat bahwa disitu t
 
 6. Kemudian kita lakukan pengujian :
 
-   -Masukkan perintah **su namauser** Disini user anggit merupakan user dari group2 dimana user anggit bukan termasuk group prakerin1.
+   * Masukkan perintah **su namauser** Disini user anggit merupakan user dari group2 dimana user anggit bukan termasuk group prakerin1.
 
-   -Masukkan perintah **nano namfile.txt** Contoh: **nano linux.txt**
+   * Masukkan perintah **nano namfile.txt** Contoh: **nano linux.txt**
 
-   -kemudian tekan **Enter**
+   * kemudian tekan **Enter**
 
 ![](https://github.com/iniadelia/prakerin/blob/main/f11.png)
 
@@ -182,9 +182,9 @@ Kita coba untuk mengetik kalimat apa saja, setelah tekan **Ctrl + O --> Ctrl + X
 
 8. Kemudian kita lihat apakah kalimat yang kita ketik tersebut muncul atau tidak dengan
         
-   Perintah: **cat namafile.txt**
+Perintah: **cat namafile.txt**
         
-   Contoh : **cat linux.txt**
+Contoh : **cat linux.txt**
 
 Jika tampilan seperti dibawah ini maka permission 543/ permissionnya -r -xr---wx yang mengartikan:
 
