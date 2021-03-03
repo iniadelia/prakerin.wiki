@@ -61,7 +61,7 @@ Atau 7 berasal dari 1+2+4 yang artinya 1 (execute), 2 (write), 4 (read) jadi 7 m
 
 Kemudian kalian kelikkan perintah **ls -lah** untuk melihat detail apa saja yang terdapat dalam folder tesebut.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/1.png)
+   ![](https://github.com/iniadelia/prakerin/blob/main/f1.png)
 
 2. Kemudian selanjutnya kita masukkan peritah Chmod
 
@@ -71,7 +71,7 @@ Kemudian kalian kelikkan perintah **ls -lah** untuk melihat detail apa saja yang
 
 Dan masukkan perintah **ls -lah** untuk mengeceknya, bisa di lihat telah berubah.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/2.png)
+![](https://github.com/iniadelia/prakerin/blob/main/f2.png)
 
 3. Oke jika masih bingung, kita beri conton lagi dengan mengubah permission linux menjadi 543.
     
@@ -81,7 +81,7 @@ Dan masukkan perintah **ls -lah** untuk mengeceknya, bisa di lihat telah berubah
 
 Dan tidak lupa masukkan perintah **ls -lah** untuk melihat atau mengecek perubahnnya.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/4.png)
+![](https://github.com/iniadelia/prakerin/blob/main/f4.png)
 
 
 **B. Chown**
@@ -104,7 +104,7 @@ Kemudian masukkan perintah chown
 
 Masukkan perintah **ls -lah** untuk menegeceknya. dan bisa dilihat kepemiikan telah berubah.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/5.png)
+![](https://github.com/iniadelia/prakerin/blob/main/f5.png)
 
 2. Kemudian kita lakukan pengujian untuk hak akses tersebut.
 
@@ -114,18 +114,18 @@ Masukkan perintah **ls -lah** untuk menegeceknya. dan bisa dilihat kepemiikan te
 
    -Dan tekan **Enter**.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/5.png)
+![](https://github.com/iniadelia/prakerin/blob/main/f6.png)
 
 3. Dan akan menampilkan tampilan dimana ada pemberitahuan bahwa **File'debian.txt'is unwritable** yang berarti user laura tidak di berikan akses untuk menulis di dalam file tersebut.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/6.png)
+![](https://github.com/iniadelia/prakerin/blob/main/f7.png)
 
 Jika sudah tekan **Ctrl + O --> Ctrl + X --> Y**
 
 Kita coba untuk menulis dan ada pemberitahuan **'Error Writing debian.txt:Permission danied'** yang berarti tidak di berikan izin untuk user tersebut.
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/7a.png)
-
+![](https://github.com/iniadelia/prakerin/blob/main/f8.png)
+    
 4. Selanjutnya kita lihat apakah kalimat yang kita ketik tersebut muncul atau tidak dengan            
 
    Perintah **cat namafile.txt**
@@ -134,7 +134,7 @@ Kita coba untuk menulis dan ada pemberitahuan **'Error Writing debian.txt:Permis
     
 Jika tampilan seperti dibawah ini maka permission 755 / -rwxr-xr-x menandakan bahwa:
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/8.png)
+![](https://github.com/iniadelia/prakerin/blob/main/f9.png)
 
    * User / pemilik dapat membaca, menulis dan dapat mengeksekusi. 
 
@@ -162,7 +162,7 @@ Lakukan pengecekkan dengan perintah **ls -lah** dan dapat dilihat bahwa disitu t
 
    * Other tidak dapat membaca, hanya dapat menulis dan dapat mengeksekusi. 
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/9.png)
+![](https://github.com/iniadelia/prakerin/blob/main/f10.png)
 
 6. Kemudian kita lakukan pengujian :
 
@@ -172,13 +172,13 @@ Lakukan pengecekkan dengan perintah **ls -lah** dan dapat dilihat bahwa disitu t
 
    -kemudian tekan **Enter**
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/10.png)
+![](https://github.com/iniadelia/prakerin/blob/main/f11.png)
 
 7. Disini ada pemberitahuan **'Error reading Training_K1.txt: Permission danied'** yang mengartikan bahwa permission denied,berarti tidak diberikan izin untuk user tersebut
 
 Kita coba untuk mengetik kalimat apa saja, setelah tekan **Ctrl + O --> Ctrl + X --> Y** 
 
-   ![](https://github.com/iniadelia/prakerin/blob/main/11.png)
+![](https://github.com/iniadelia/prakerin/blob/main/f12.png)
 
 8. Kemudian kita lihat apakah kalimat yang kita ketik tersebut muncul atau tidak dengan
         
@@ -194,6 +194,6 @@ Jika tampilan seperti dibawah ini maka permission 543/ permissionnya -r -xr---wx
 
    -Other tidak dapat membaca, hanya dapat menulis dan dapat mengeksekusi.
 
- ![](https://github.com/iniadelia/prakerin/blob/main/12.png)
+![](https://github.com/iniadelia/prakerin/blob/main/f13.png)
 
    
