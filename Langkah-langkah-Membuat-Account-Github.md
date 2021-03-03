@@ -2,11 +2,11 @@ Github adalah sebuah layanan host website yang di rancang khusus untuk developer
 
 1. Pertama kalian bisa masuk pada link berikut ini [https://github.com/](https://github.com/) setelah itu klik **Sign up** seperti gambar di bawah
 
-![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_1.png)
+![](https://github.com/iniadelia/prakerin/blob/main/1.1.png)
 
 2. Kemudian kalian bisa isi **username**, **email** dan **password** untuk account Github kalian
 
-![](https://github.com/iniadelia/prakerin/blob/main/Screenshot_2.png)
+![](https://github.com/iniadelia/prakerin/blob/main/1.2.png)
 
 3. Lalu kalian klik **verify**
 
