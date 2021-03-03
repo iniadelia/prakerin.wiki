@@ -78,9 +78,9 @@ lalu cek dengan menggunakan perintah **ls -lah**
 
 chmod 775 berarti:
 
-   * 7 pada digit pertama mengartikan bahwa owner debirikan permission read,write dan excute 
-   * 7 pada digit ke dua mengartikan bahwa suatu grup dan anggota nya deberikan permission read,write dan execute
-   * 5 pada digit ke tiga mengartikan bahwa suatu other atau user lain hanya mendapatkan permission read dan excute
+   * 7 pada digit pertama mengartikan bahwa owner di beberikan permission read,write dan excute.
+   * 7 pada digit ke dua mengartikan bahwa  grup dan anggota nya deberikan permission read,write dan execute.
+   * 5 pada digit ke tiga mengartikan bahwa other atau user lain hanya mendapatkan permission read dan excute.
 
 10. Kemudian pindah ke direktori **/etc/ssh**, lalu cek apakah ada filename sshd_config.
 
@@ -132,7 +132,7 @@ Dan dapat dilihat bahwa sshd telah listen.
 
   ![](https://github.com/iniadelia/prakerin/blob/main/16.png)
 
-2. Kemudian masuk ke directori yang telah di buat tadi dan coba lah upload file disana, Dengan cara men-drag file tersebut ke direktori atau folder.
+2. Kemudian masuk ke direktori yang telah di buat tadi dan coba lah upload file disana, Dengan cara men-drag file tersebut ke direktori atau folder.
 
   ![](https://github.com/iniadelia/prakerin/blob/main/17.png)
 
@@ -146,7 +146,7 @@ Dan bagaimana jika login dengan menggunakan user yang tidak tergabung dalam grou
 
   ![](https://github.com/iniadelia/prakerin/blob/main/19.png)
 
-2. Kemudian masuk ke directori yang telah di buat tadi dan coba lah upload file disana, Dengan cara men-drag file tersebut ke direktori atau folder.
+2. Kemudian masuk ke direktori yang telah di buat tadi dan coba lah upload file disana, Dengan cara men-drag file tersebut ke direktori atau folder.
 
   ![](https://github.com/iniadelia/prakerin/blob/main/20.png)
 
